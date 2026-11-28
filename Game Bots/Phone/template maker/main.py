@@ -24,7 +24,7 @@ def main():
             break
         screen = screenshot()
         cv2.namedWindow("Select template", cv2.WINDOW_NORMAL)
-        cv2.resizeWindow("Select template", 540, 960)
+        cv2.resizeWindow("Select template", 915, 1625)
         # Drag a box, press ENTER/SPACE to confirm, C to cancel
         x, y, w, h = cv2.selectROI("Select template", screen, showCrosshair=False)
         cv2.destroyAllWindows()

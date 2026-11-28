@@ -8,7 +8,6 @@ import pyautogui
 import threading
 
 
-bot_active = False
 
 
 
@@ -49,12 +48,32 @@ def show_mouse_pos(bot_active:threading.Event, mouse_pos:threading.Event) -> Non
         mouse_pos.clear()
     else:
         mouse_pos.set()
-        print(f"{pyautogui.displayMousePosition()}")
+        x, y = pyautogui.position()
+        print(f"X:{x:<4}, Y:{y:<4}")
+
 
 def tap(x:int,y:int,repeat=1) -> None:
     """ Simulates a tap in bluestacks at (x,y) position and repeats {amount} times."""
     for _ in range(repeat):
+        print(f"Tapping: X:{x}, Y:{y}")
         subprocess.run(['adb', 'shell', 'input', 'tap', str(x), str(y)])
+
+
+def tap_and_hold(x:int, y:int, duration_seconds:int=1) -> None:
+    """ Taps at a spot and holds for _ milliseconds. """
+    command = [
+        "adb",
+        "shell",
+        "input",
+        "swipe",
+        str(x),
+        str(y),  # Start coordinates
+        str(x),
+        str(y),  # End coordinates (identical to start)
+        str(duration_seconds*1000),  # Hold duration in milliseconds -> Seconds
+    ]
+    subprocess.run(command, check=True)
+
 
 
 def drag(x1:int, y1:int, x2:int, y2:int, duration_ms=1000) -> None:
@@ -67,6 +86,7 @@ def drag(x1:int, y1:int, x2:int, y2:int, duration_ms=1000) -> None:
     ]
     subprocess.run(command, check=True)
 
+
 def click_if_found(screen, template, threshold=0.85) -> None:
     """ Finds the matching template and clicks it. """
     pos = find(screen, template, threshold)
@@ -75,7 +95,3 @@ def click_if_found(screen, template, threshold=0.85) -> None:
         return True
     return False
 #############################
-def observatory():
-    """ Collects the observatory points """
-def mining():
-    """ Attempts the mining minigame """
