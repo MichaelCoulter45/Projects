@@ -2,7 +2,7 @@
 # 
 import logic
 import time
-
+import pyautogui
 """ 
 phase 0: brand new prestige, upgrade basic line
 phase 1: buy weapons
@@ -16,98 +16,124 @@ phase 5: prestige
 
 
 
-phase = "idle"
-def set_phase():
+# def __init__(self) -> None:
+#     self.phase:str = "idle"
+
+
+def set_phase(self, new_phase:str) -> None:
     """ Sets the bot to a certain phase """
-#######################
-def idle():
+    self.phase = new_phase
+
+
+def phase_idle(self) -> None:
     """ Puts the bot on idle and waiting """
-    phase = "idle"
-    time.sleep(1)
-    return phase
+    self.set_phase("idle")
 
 
-def activate_skills(skills:int=1):
+def phase_beginning(self) -> None:
+    """ Phase 1 - beginning prestige """
+    self.set_phase("beginning")
+    upgrade_first_weapon()
+
+
+def phase_main(self) -> None:
+    """ Main loop phase """
+    self.set_phase("main")
+
+
+def phase_prestige(self) -> None:
+    """ Prestiging phase """
+    self.set_phase("prestige")
+#######################
+def activate_skills(skills:int=1) -> None:
     """ Activates skills up to however many you have. """
-    min_x = 0
-    max_x = 1345
-    min_y = 44
-    max_y = 2065
-    
-    relative_x = 230 # 230 pixels from the start of the bluestacks window
-    relative_y = 1150 
+    relative_x = 215 # 230 pixels from the start of the bluestacks window
+    relative_y = 1115 
     
     print(f"\n__Activating Skills__")
-    for count, _ in enumerate(range(skills)):
+    for _ in range(skills):
         logic.tap(relative_x,relative_y)
         relative_x = relative_x + 160 # About 160 pixels from one skill to the next.
-        time.sleep(0.5)
 
 
-def new_prestige():
-    """ brand new prestige, upgrade basic line """
-def buy_weapons():
+def buy_weapons(weapon_slots:int=1) -> None:
     """ buy weapons """
-def upgrade_first_weapon():
+    logic.tap(500,1400) # Unlock weapon 2
+    logic.tap(540,1100) # Choose weapon - second slot
+    for _ in range(weapon_slots-1):
+        logic.tap(500,1600) # Unlock weapon 3
+        logic.tap(540,1100) # Choose weapon - second slot
+        logic.drag(500,1600,500,1410) # Drags screen to show new weapon slot to buy
+
+
+def upgrade_first_weapon() -> None:
     """ upgrades the first weapon: Basic line """
-    relative_x = 940
-    relative_y = 1480
-    
+    relative_x = 900
+    relative_y = 1275
+    reset_weapons_list()
+    print(f"Upgrading first weapon")
+    logic.tap_and_hold(relative_x, relative_y, duration_seconds=10)
 
 
-def upgrade_all_weapons(weapon_slots=1):
+def upgrade_last_weapon() -> None:
+    logic.tap_and_hold(900, 1400, duration_seconds=10)
+
+
+def upgrade_all_weapons(weapon_slots=1) -> None:
     """ upgrade all weapons """
     print(f"\n__Upgrading All Weapons__")
-    relative_x = 940
-    relative_y = 1480
+    relative_x = 900
+    relative_y = 1450
     
     drag_x1, drag_y1 = relative_x, relative_y
-    drag_x2, drag_y2 = relative_x, relative_y - 151
+    drag_x2, drag_y2 = relative_x, relative_y - 161
     
     # Set the weapons list to the beginning.
-    reset_weapons_list()
+    upgrade_first_weapon()
+    activate_skills(skills=6)
     # Upgrade weapons one by one.
-    for count, _ in enumerate(range(weapon_slots)):
-        print(f"Weapon #{count+1}")
+    for count, _ in enumerate(range(weapon_slots-1)):
+        print(f"Upgrading Weapon #{count+2}")
+        
         logic.tap_and_hold(relative_x,relative_y,duration_seconds=10)
-        logic.drag(drag_x1, drag_y1, drag_x2, drag_y2, duration_ms=500)
+        logic.drag(drag_x1, drag_y1, drag_x2, drag_y2, duration_ms=1000)
 
 
-def reset_weapons_list(weapon_slots=15):
+def reset_weapons_list(weapon_slots=15) -> None:
     # Set the weapons list to the beginning.
-    """ Resets the weapons list """
+    """ Scrolls the weapons list to the first weapon. """
     print(f"__Resetting Weapons List__")
-    relative_x = 940
+    relative_x = 900
     relative_y = 1510
     
-    drag_x1, drag_y1 = relative_x, relative_y
-    drag_x2, drag_y2 = relative_x, relative_y - 170
-    
-    for count, _ in enumerate(range(weapon_slots)):
-        logic.drag(900, relative_y, 900, relative_y+170, duration_ms=50)
-        time.sleep(0.1)
+    for _ in range(weapon_slots):
+        logic.drag(relative_x, relative_y, relative_x, relative_y+170, duration_ms=50)
 
 
-def check_for_prestige(target_planet:int=11):
+def check_for_prestige(target_planet:int=11) -> None:
     """ check for prestige requirements """
+    # Likely using Computer Vision or maybe a timer in main.py...
 
 
 
-def prestige():
+def prestige() -> None:
     """ prestige """
     print("Prestiging...")
-    logic.tap(1030,1925)
-    time.sleep(0.1)
-    logic.tap(560,500)
-    time.sleep(0.1)
-    logic.tap(560,1220)
-    time.sleep(0.1)
-    logic.tap(1030,1925)
-    time.sleep(0.1)
+    logic.tap(980,1825)
+    logic.tap(545,480)
+    logic.tap(545,1160)
+    logic.tap(980,1825)
 #######################
-def observatory():
+def observatory() -> None:
     """ Collects the observatory points """
-def mining():
-    """ Attempts the mining minigame """
-def check_event():
+    
+
+
+def mining() -> None:
+    """ Attempts the mining minigame using template matching to find and click ores. """
+    
+
+
+def check_event() -> None:
     """ Collects event points """
+    

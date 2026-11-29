@@ -3,14 +3,14 @@
 """ This is based on using assigning ADP to the Bluestacks emulator """
 """ 
 Some terminal commands:
-adb connect 127.0.0.1:5555 
-C:\\platform-tools\\adb.exe devices
+adb connect 127.0.0.1:5555              -> Connects bluestacks to ADB (Make sure ADB is enabled in Bluestacks' settings - (Android Debug Bridge))
+C:\\platform-tools\\adb.exe devices     -> reports what devices are connected to ADB
+adb shell wm size                       -> reports the device's dimentions
 """
 import keyboard
 import time
 import threading
 
-import decider
 import gui
 import logic
 
@@ -28,21 +28,32 @@ def run() -> None:
     bot_active = threading.Event()
     mouse_pos = threading.Event()
     
+    cycles = 4
+    skills = 6
+    weapon_slots = 11
+    
     keyboard.add_hotkey(hotkey_pause, logic.toggle_bot, args=(bot_active,))
     keyboard.add_hotkey(hotkey_show_mouse_pos, logic.show_mouse_pos, args=(bot_active, mouse_pos))
     
     print("Running...")
     while True:
         while bot_active.is_set():
-            print(f"\t...Starting Cycle...")
-            for count, _ in enumerate(range(3)):
-                phases.activate_skills(skills=6)
-                phases.upgrade_all_weapons(weapon_slots=11)
+            print(f"\n\t...Starting Cycle...")
+            
+            phases.activate_skills(skills)
+            phases.upgrade_first_weapon()
+            phases.buy_weapons(weapon_slots)
+            phases.upgrade_last_weapon()
+            for count, _ in enumerate(range(cycles)):
+                print(f"\n...Cycle: {count} ...")
+                phases.upgrade_all_weapons(weapon_slots)
                 ###
+            
             phases.prestige()
-            print(f"\t...End of Cycle...")
+            ##################
+            print(f"\n\t...Restarting Cycle...")
             time.sleep(1)
-            ###
+            ##################
         
         ###
         time.sleep(0.5)

@@ -49,7 +49,7 @@ def show_mouse_pos(bot_active:threading.Event, mouse_pos:threading.Event) -> Non
     else:
         mouse_pos.set()
         x, y = pyautogui.position()
-        print(f"X:{x:<4}, Y:{y:<4}")
+        print(f"X:{x}, Y:{y}")
 
 
 def tap(x:int,y:int,repeat=1) -> None:
@@ -57,6 +57,7 @@ def tap(x:int,y:int,repeat=1) -> None:
     for _ in range(repeat):
         print(f"Tapping: X:{x}, Y:{y}")
         subprocess.run(['adb', 'shell', 'input', 'tap', str(x), str(y)])
+        time.sleep(0.1)
 
 
 def tap_and_hold(x:int, y:int, duration_seconds:int=1) -> None:
@@ -73,10 +74,11 @@ def tap_and_hold(x:int, y:int, duration_seconds:int=1) -> None:
         str(duration_seconds*1000),  # Hold duration in milliseconds -> Seconds
     ]
     subprocess.run(command, check=True)
+    time.sleep(0.1)
 
 
 
-def drag(x1:int, y1:int, x2:int, y2:int, duration_ms=1000) -> None:
+def drag(x1:int, y1:int, x2:int, y2:int, duration_ms=500) -> None:
     """ Simulate tap and drag from (x1,y1) to (x2,y2) for z milliseconds. """
     command = [
         "adb", "shell", "input", "swipe",
@@ -85,6 +87,7 @@ def drag(x1:int, y1:int, x2:int, y2:int, duration_ms=1000) -> None:
         str(duration_ms),
     ]
     subprocess.run(command, check=True)
+    time.sleep(0.1)
 
 
 def click_if_found(screen, template, threshold=0.85) -> None:
