@@ -21,14 +21,26 @@ hotkey_pause = ']'
 hotkey_show_mouse_pos = '.'
 
 
-
+""" 
+----- Things to implement:
+- Collect event points
+- Collect observatory points
+- Mining Minigame
+- Quit App button/function
+- Better pause system
+- GUI
+- Smarter weapon buying detection
+- Smart detection with CV 
+    - Prestige at planet 6
+    - Upgrade weapons until the cost is red
+"""
 #############################
 def run() -> None:
     """ The main bot loop """
     bot_active = threading.Event()
     mouse_pos = threading.Event()
     
-    cycles = 4
+    cycles = 2
     skills = 6
     weapon_slots = 11
     

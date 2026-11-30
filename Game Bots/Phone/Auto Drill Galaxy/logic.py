@@ -55,7 +55,7 @@ def show_mouse_pos(bot_active:threading.Event, mouse_pos:threading.Event) -> Non
 def tap(x:int,y:int,repeat=1) -> None:
     """ Simulates a tap in bluestacks at (x,y) position and repeats {amount} times."""
     for _ in range(repeat):
-        print(f"Tapping: X:{x}, Y:{y}")
+        # print(f"Tapping: X:{x}, Y:{y}")
         subprocess.run(['adb', 'shell', 'input', 'tap', str(x), str(y)])
         time.sleep(0.1)
 

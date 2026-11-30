@@ -58,6 +58,19 @@ def activate_skills(skills:int=1) -> None:
 
 def buy_weapons(weapon_slots:int=1) -> None:
     """ buy weapons """
+    weapon_priority = [
+        "shockwave nova",
+        "rotating star",
+        "orbiting saw",
+        "gravity claw",
+        "black hole",
+        "chain arc",
+        "tree lightning",
+        "drill lance",
+        
+        "mortar",
+        "scatter burst",
+    ]
     logic.tap(500,1400) # Unlock weapon 2
     logic.tap(540,1100) # Choose weapon - second slot
     for _ in range(weapon_slots-1):
@@ -88,15 +101,14 @@ def upgrade_all_weapons(weapon_slots=1) -> None:
     drag_x1, drag_y1 = relative_x, relative_y
     drag_x2, drag_y2 = relative_x, relative_y - 161
     
-    # Set the weapons list to the beginning.
-    upgrade_first_weapon()
-    activate_skills(skills=6)
     # Upgrade weapons one by one.
-    for count, _ in enumerate(range(weapon_slots-1)):
-        print(f"Upgrading Weapon #{count+2}")
-        
-        logic.tap_and_hold(relative_x,relative_y,duration_seconds=10)
-        logic.drag(drag_x1, drag_y1, drag_x2, drag_y2, duration_ms=1000)
+    for _ in range(1):
+        upgrade_first_weapon()
+        activate_skills(skills=6)
+        for count, _ in enumerate(range(weapon_slots-1)):
+            print(f"Upgrading Weapon #{count+2}")
+            logic.tap_and_hold(relative_x,relative_y,duration_seconds=10)
+            logic.drag(drag_x1, drag_y1, drag_x2, drag_y2, duration_ms=1000)
 
 
 def reset_weapons_list(weapon_slots=15) -> None:
@@ -115,7 +127,6 @@ def check_for_prestige(target_planet:int=11) -> None:
     # Likely using Computer Vision or maybe a timer in main.py...
 
 
-
 def prestige() -> None:
     """ prestige """
     print("Prestiging...")
@@ -126,7 +137,14 @@ def prestige() -> None:
 #######################
 def observatory() -> None:
     """ Collects the observatory points """
-    
+    logic.tap(800, 1800)
+    logic.tap(800, 1670)
+    logic.tap(700, 1500)
+    logic.tap(550, 1475)
+    logic.tap(550, 1200)
+    logic.tap(850, 515)
+    logic.tap(550, 1650)
+    logic.tap(800, 1800)
 
 
 def mining() -> None:
@@ -136,4 +154,8 @@ def mining() -> None:
 
 def check_event() -> None:
     """ Collects event points """
-    
+    logic.tap(90, 580)
+    logic.tap(540, 1300)
+    logic.tap(540, 1130)
+    logic.tap(855, 580)
+    logic.tap(80, 1925)
