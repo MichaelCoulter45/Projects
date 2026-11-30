@@ -3,9 +3,9 @@
 """ This is based on using assigning ADP to the Bluestacks emulator """
 """ 
 Some terminal commands:
-adb connect 127.0.0.1:5555              -> Connects bluestacks to ADB (Make sure ADB is enabled in Bluestacks' settings - (Android Debug Bridge))
-C:\\platform-tools\\adb.exe devices     -> reports what devices are connected to ADB
-adb shell wm size                       -> reports the device's dimentions
+    adb connect 127.0.0.1:5555              -> Connects bluestacks to ADB (Make sure ADB is enabled in Bluestacks' settings - (Android Debug Bridge))
+    C:\\platform-tools\\adb.exe devices     -> reports what devices are connected to ADB
+    adb shell wm size                       -> reports the device's dimentions
 """
 import keyboard
 import time
@@ -28,8 +28,11 @@ hotkey_show_mouse_pos = '.'
 - Mining Minigame
 - Quit App button/function
 - Better pause system
+- Better hotkey list
+- Ability for user to change hotkeys
 - GUI
 - Smarter weapon buying detection
+- Add enable/disable functionality to each phase. Check boxes for GUI
 - Smart detection with CV 
     - Prestige at planet 6
     - Upgrade weapons until the cost is red
@@ -57,7 +60,7 @@ def run() -> None:
             phases.buy_weapons(weapon_slots)
             phases.upgrade_last_weapon()
             for count, _ in enumerate(range(cycles)):
-                print(f"\n...Cycle: {count} ...")
+                print(f"\n...Cycle: {count}/{cycles} ...")
                 phases.upgrade_all_weapons(weapon_slots)
                 ###
             
