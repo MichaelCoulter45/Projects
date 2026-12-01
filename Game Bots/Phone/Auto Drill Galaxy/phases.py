@@ -114,7 +114,7 @@ def upgrade_all_weapons(weapon_slots=1) -> None:
 def reset_weapons_list(weapon_slots=15) -> None:
     # Set the weapons list to the beginning.
     """ Scrolls the weapons list to the first weapon. """
-    print(f"__Resetting Weapons List__")
+    print(f"--> Resetting Weapons List")
     relative_x = 900
     relative_y = 1510
     

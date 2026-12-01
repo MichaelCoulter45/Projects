@@ -43,7 +43,8 @@ def run() -> None:
     bot_active = threading.Event()
     mouse_pos = threading.Event()
     
-    cycles = 2
+    run_count = 0
+    upgrade_cycles = 2
     skills = 6
     weapon_slots = 11
     
@@ -53,14 +54,15 @@ def run() -> None:
     print("Running...")
     while True:
         while bot_active.is_set():
-            print(f"\n\t...Starting Cycle...")
+            run_count += 1
+            print(f"\n\t...Starting Run #{run_count}...")
             
             phases.activate_skills(skills)
             phases.upgrade_first_weapon()
             phases.buy_weapons(weapon_slots)
             phases.upgrade_last_weapon()
-            for count, _ in enumerate(range(cycles)):
-                print(f"\n...Cycle: {count}/{cycles} ...")
+            for count, _ in enumerate(range(upgrade_cycles)):
+                print(f"\n...Weapons Upgrade Cycle: {count}/{upgrade_cycles} ...")
                 phases.upgrade_all_weapons(weapon_slots)
                 ###
             
