@@ -1,0 +1,1502 @@
+appointment_id,appointment_date,client_id,provider_id,service_type,appointment_status,appointment_duration,appointment_fee,payment_status,payment_amount
+A00001,2026-06-13,C00058,P001,Family Therapy,Completed,60,180,Paid,180
+A00002,2026-01-27,C00280,P001,Consultation,Completed,30,75,Paid,75
+A00003,2026-03-01,C00259,P005,Individual Therapy,Completed,60,150,Paid,150
+A00004,2026-06-29,C00280,P004,Couples Therapy,Completed,60,200,Paid,200
+A00005,2026-01-02,C00082,P006,Consultation,Completed,30,75,Paid,75
+A00006,2026-03-28,C00053,P001,Consultation,Completed,30,75,Paid,75
+A00007,2026-06-04,C00136,P001,Consultation,Completed,30,75,Partial,32.95
+A00008,2026-05-22,C00151,P006,Family Therapy,Completed,60,180,Paid,180
+A00009,2026-01-12,C00117,P003,Individual Therapy,canceled,60,150,Unpaid,0
+A00010,2026-04-08,C00143,P004,Family Therapy,Completed,60,180,Paid,180
+A00011,2026-06-21,C00137,P006,Individual Therapy,Completed,60,150,Paid,150
+A00012,2026-03-04,C00084,P004,Consultation,Completed,30,75,Unpaid,0
+A00013,2026-06-26,C00286,P002,Family Therapy,canceled,60,180,Paid,0
+A00014,2026-02-28,C00017,P003,Consultation,Completed,30,75,Paid,75
+A00015,2026-05-26,C00162,P002,Consultation,Completed,30,75,Unpaid,0
+A00016,2026-04-28,C00074,P003,Couples Therapy,Completed,60,200,Paid,200
+A00017,2026-03-09,C00300,P004,Consultation,Completed,30,75,Partial,23.94
+A00018,2026-05-07,C00047,P001,Individual Therapy,Completed,60,150,Paid,150
+A00019,2026-06-24,C00217,P005,Individual Therapy,Completed,60,150,Paid,150
+A00020,2026-04-30,C00271,P003,Individual Therapy,Completed,60,150,Paid,150
+A00021,2026-05-18,C00137,P006,Family Therapy,Completed,60,180,Paid,180
+A00022,2026-04-27,C00002,P006,Family Therapy,No-Show,60,180,Paid,0
+A00023,2026-05-10,C00055,P006,Family Therapy,canceled,60,180,Paid,0
+A00024,2026-02-20,C00079,P003,Couples Therapy,Completed,60,200,Paid,200
+A00025,2026-05-16,C00001,P005,Family Therapy,Completed,60,180,Paid,180
+A00026,2026-04-03,C00158,,Individual Therapy,Completed,60,150,Paid,150
+A00027,2026-01-21,C00044,P006,Consultation,Completed,30,75,Partial,38.73
+A00028,2026-02-02,C00066,P006,Consultation,No-Show,30,75,Paid,0
+A00029,2026-05-16,C00217,P002,Couples Therapy,Completed,60,200,Paid,200
+A00030,2026-06-21,C00192,P004,Consultation,Completed,30,75,Paid,75
+A00031,2026-03-28,C00011,P005,Couples Therapy,Completed,60,200,Paid,200
+A00032,2026-06-11,C00031,P002,Individual Therapy,canceled,60,150,Unpaid,0
+A00033,2026-01-19,C00264,P002,Family Therapy,Completed,60,180,Paid,180
+A00034,2026-02-03,C00293,P005,Consultation,Completed,30,75,Paid,75
+A00035,2026-04-15,C00098,P001,Individual Therapy,Completed,60,150,Paid,150
+A00036,2026-04-16,C00240,P006,Individual Therapy,Completed,60,150,Partial,44.88
+A00037,2026-04-14,C00174,P001,Couples Therapy,Completed,60,200,Paid,200
+A00038,2026-02-05,C00217,P002,Family Therapy,Completed,60,180,Unpaid,0
+A00039,2026-01-20,C00227,P005,Individual Therapy,Completed,60,150,Partial,100.2
+A00040,2026-01-24,C00122,P002,Consultation,Completed,30,75,Paid,75
+A00041,2026-04-13,C00031,P002,Consultation,Completed,30,75,Paid,75
+A00042,2026-04-27,C00147,P004,Consultation,Completed,30,75,Paid,75
+A00043,2026-01-15,C00297,P006,Individual Therapy,Completed,60,150,Paid,150
+A00044,2026-05-30,C00245,P005,Couples Therapy,Completed,60,200,Paid,200
+A00045,2026-02-17,C00036,P005,Individual Therapy,Completed,60,150,Paid,150
+A00046,2026-01-31,C00292,P002,Individual Therapy,Completed,60,150,Paid,150
+A00047,2026-05-30,C00290,P005,Family Therapy,canceled,60,180,Paid,0
+A00048,2026-03-22,C00123,P003,Consultation,Completed,30,75,Paid,75
+A00049,2026-04-28,C00162,P001,Individual Therapy,Completed,60,150,Partial,112.21
+A00050,2026-01-19,C00276,P002,Family Therapy,Completed,60,180,Paid,180
+A00051,2026-01-18,C00126,P003,Family Therapy,completed,60,180,Paid,180
+A00052,2026-06-30,C00155,P005,Individual Therapy,Completed,60,150,Paid,150
+A00053,2026-06-19,C00054,P002,Family Therapy,Completed,60,180,Paid,180
+A00054,2026-05-22,C00080,P003,Family Therapy,Completed,60,180,Paid,180
+A00055,2026-02-22,C00136,P005,Consultation,Completed,30,75,Unpaid,0
+A00056,2026-01-14,C00048,P006,Consultation,canceled,30,75,Paid,0
+A00057,2026-03-27,C00067,P006,Family Therapy,Completed,60,180,Paid,180
+A00058,2026-06-30,C00219,P005,Individual Therapy,Completed,60,150,Unpaid,0
+A00059,2026-06-26,C00077,P005,Individual Therapy,canceled,60,150,Paid,0
+A00060,2026-02-07,C00221,P002,Individual Therapy,Completed,60,150,Unpaid,0
+A00061,2026-01-11,C00184,P002,Couples Therapy,Completed,60,200,Paid,200
+A00062,2026-05-24,C00209,P005,Couples Therapy,canceled,60,200,Paid,0
+A00063,2026-02-11,C00091,P004,Individual Therapy,Completed,60,150,Unpaid,0
+A00064,2026-04-16,C00128,P003,Couples Therapy,Completed,60,200,Paid,200
+A00065,2026-01-10,C00241,P002,Couples Therapy,Completed,60,200,Paid,200
+A00066,2026-03-20,C00117,P002,Individual Therapy,Completed,60,150,Paid,150
+A00067,2026-03-13,C00036,P003,Family Therapy,Completed,60,180,Paid,180
+A00068,2026-05-18,C00170,P001,Individual Therapy,canceled,60,150,Paid,0
+A00069,2026-05-29,C00136,P001,Individual Therapy,Completed,60,150,Paid,150
+A00070,2026-03-22,C00224,P005,Individual Therapy,Completed,60,150,Paid,150
+A00071,2026-03-07,C00023,P006,Consultation,Completed,30,75,Unpaid,0
+A00072,2026-05-18,C00101,P003,Consultation,Completed,30,75,Paid,75
+A00073,2026-03-26,C00161,P006,Individual Therapy,Completed,60,150,Paid,150
+A00074,2026-03-21,C00210,P003,Consultation,Completed,30,75,Paid,75
+A00075,2026-02-19,C00216,P006,Consultation,Completed,30,75,Unpaid,0
+A00076,01/15/2026,C00292,P003,Consultation,Completed,30,75,Paid,75
+A00077,2026-03-15,C00108,P004,Family Therapy,Completed,60,180,Paid,180
+A00078,2026-02-24,C00262,P004,Couples Therapy,Completed,60,200,Paid,200
+A00079,2026-06-19,C00172,P001,Couples Therapy,Completed,60,200,Paid,200
+A00080,2026-02-20,C00076,P001,Individual Therapy,Completed,60,150,Paid,150
+A00081,2026-01-19,C00234,P004,Couples Therapy,Completed,60,200,Paid,200
+A00082,2026-04-13,C00125,P002,Individual Therapy,canceled,60,150,Unpaid,0
+A00083,2026-01-28,C00218,P002,Couples Therapy,Completed,60,200,Paid,200
+A00084,2026-04-29,C00026,P005,Couples Therapy,canceled,60,200,Paid,0
+A00085,2026-02-04,C00238,P006,Family Therapy,No-Show,60,180,Unpaid,0
+A00086,2026-06-06,C00259,P004,Consultation,canceled,30,75,Paid,0
+A00087,2026-05-02,C00231,P003,Couples Therapy,canceled,60,200,Paid,0
+A00088,2026-05-14,C00249,P006,Couples Therapy,Completed,60,200,Paid,200
+A00089,2026-03-15,C00121,P003,Family Therapy,Completed,60,180,Paid,180
+A00090,2026-02-05,C00078,P002,Consultation,Completed,30,75,Paid,75
+A00091,2026-01-17,C00213,P004,Family Therapy,Completed,60,180,Paid,180
+A00092,2026-02-22,C00216,P004,Individual Therapy,canceled,60,150,Paid,0
+A00093,2026-04-08,C00245,P001,Family Therapy,Completed,60,180,Paid,180
+A00094,2026-04-18,C00276,P006,Couples Therapy,Completed,60,200,Paid,200
+A00095,2026-05-05,C00015,P004,Family Therapy,Completed,60,180,Paid,180
+A00096,2026-02-12,C00240,P002,Individual Therapy,canceled,60,150,Paid,0
+A00097,2026-06-19,C00014,P001,Consultation,Completed,30,75,Paid,75
+A00098,2026-01-13,C00134,P004,Family Therapy,Completed,60,180,Paid,180
+A00099,2026-04-08,C00143,P004,Family Therapy,canceled,60,180,Paid,0
+A00100,2026-05-19,C00027,P003,Couples Therapy,Completed,60,200,Paid,200
+A00101,2026-06-16,C00021,P001,Couples Therapy,Completed,60,200,Paid,
+A00102,2026-02-09,C00123,P002,Consultation,Completed,30,75,Paid,75
+A00103,2026-02-25,C00239,P006,Family Therapy,Completed,60,180,Paid,180
+A00104,2026-06-05,C00059,P002,Family Therapy,Completed,60,180,Paid,180
+A00105,2026-03-21,C00295,P006,Consultation,Completed,30,75,Paid,75
+A00106,2026-01-20,C00125,P001,Family Therapy,canceled,60,180,Paid,0
+A00107,2026-01-31,C00290,P001,Family Therapy,Completed,60,180,Paid,180
+A00108,2026-01-18,C00260,P006,Family Therapy,Completed,60,180,Paid,180
+A00109,2026-05-06,C00055,P004,Family Therapy,Completed,60,180,Paid,180
+A00110,2026-02-09,C00223,P002,Family Therapy,Completed,60,180,Unpaid,0
+A00111,2026-05-04,C00239,P004,Family Therapy,Completed,60,180,Paid,180
+A00112,2026-01-23,C00143,P004,Couples Therapy,Completed,60,200,Paid,200
+A00113,2026-06-21,C00195,P003,Individual Therapy,Completed,60,150,Paid,150
+A00114,2026-05-05,C00109,P003,Family Therapy,Completed,60,180,Unpaid,0
+A00115,2026-06-29,C00142,P005,Individual Therapy,Completed,60,150,Paid,150
+A00116,2026-03-03,C00209,P004,Couples Therapy,Completed,60,200,Paid,200
+A00117,2026-05-06,C00230,P001,Individual Therapy,Completed,60,150,Paid,150
+A00118,2026-03-04,C00157,P006,Family Therapy,Completed,60,180,Paid,180
+A00119,2026-04-19,C00282,P003,Family Therapy,Completed,60,180,Paid,180
+A00120,2026-03-06,C00119,P001,Couples Therapy,Completed,60,200,Paid,200
+A00121,2026-06-26,C00095,P002,Couples Therapy,Completed,60,200,Paid,200
+A00122,2026-05-31,C00269,P005,Family Therapy,No-Show,60,180,Paid,0
+A00123,2026-03-17,C00117,P003,Couples Therapy,Completed,60,200,Paid,200
+A00124,2026-02-02,C00141,P001,Individual Therapy,Completed,60,150,Paid,150
+A00125,2026-02-02,C00252,P001,Individual Therapy,Completed,60,150,Paid,150
+A00126,2026-04-23,C00175,P002,Individual Therapy,Completed,60,150,Unpaid,0
+A00127,2026-01-30,C00034,P004,Consultation,Completed,30,75,Paid,75
+A00128,2026-01-14,C00078,P002,Family Therapy,Completed,60,180,Paid,180
+A00129,2026-05-23,C00214,P005,Couples Therapy,Completed,60,200,Paid,200
+A00130,2026-04-24,C00153,P005,Consultation,Completed,30,75,Paid,75
+A00131,2026-06-06,C00051,P002,Couples Therapy,Completed,60,200,Paid,200
+A00132,2026-03-03,C00089,P005,Individual Therapy,Completed,60,150,Paid,150
+A00133,2026-06-26,C00241,P003,Individual Therapy,Completed,60,150,Paid,150
+A00134,2026-06-29,C00233,P001,Couples Therapy,canceled,60,200,Paid,0
+A00135,2026-06-10,C00102,P004,Individual Therapy,Completed,60,150,Paid,150
+A00136,2026-03-10,C00073,P001,Individual Therapy,Completed,60,150,Paid,150
+A00137,2026-05-26,C00148,P004,Individual Therapy,Completed,60,150,Paid,150
+A00138,2026-04-14,C00140,P005,Consultation,Completed,30,75,Paid,75
+A00139,2026-04-21,C00166,P005,Family Therapy,Completed,60,180,Paid,180
+A00140,2026-06-22,C00295,P005,Individual Therapy,No-Show,60,150,Paid,0
+A00141,2026-03-10,C00296,P001,Couples Therapy,Completed,60,200,Paid,200
+A00142,2026-03-13,C00093,P005,Consultation,Completed,30,75,Paid,75
+A00143,2026-01-24,C00241,P003,Consultation,Completed,30,75,Paid,75
+A00144,2026-02-11,C00169,P004,Consultation,Completed,30,75,Unpaid,0
+A00145,2026-05-21,C00019,P004,Individual Therapy,Completed,60,150,Paid,150
+A00146,2026-04-14,C00264,P001,Consultation,Completed,30,75,Paid,75
+A00147,2026-04-03,C00256,P006,Consultation,Completed,30,75,Paid,75
+A00148,2026-05-21,C00068,P003,Consultation,canceled,30,75,Paid,0
+A00149,2026-01-08,C00123,P006,Couples Therapy,Completed,60,200,Paid,200
+A00150,2026-04-15,C00048,P002,Individual Therapy,Completed,60,150,Paid,150
+A00151,2026-02-09,C00256,P006,Family Therapy,Completed,60,180,Paid,180
+A00152,2026-05-04,C00242,P002,Consultation,Completed,30,75,Paid,75
+A00153,2026-06-03,C00261,P006,Couples Therapy,canceled,60,200,Paid,0
+A00154,2026-04-17,C00175,P005,Family Therapy,canceled,60,180,Paid,0
+A00155,2026-03-18,C00297,P006,Consultation,canceled,30,75,Paid,0
+A00156,2026-05-04,C00177,P003,Consultation,Completed,30,75,Paid,75
+A00157,2026-02-18,C00123,P005,Consultation,Completed,30,75,Paid,75
+A00158,2026-01-12,C00163,P006,Consultation,Completed,30,75,Paid,75
+A00159,2026-04-09,C00078,P004,Individual Therapy,Completed,60,150,Partial,62.4
+A00160,2026-01-26,C00226,P001,Consultation,Completed,30,75,Paid,75
+A00161,2026-06-17,C00080,P001,Consultation,Completed,30,75,Paid,75
+A00162,2026-06-09,C00204,P006,Individual Therapy,canceled,60,150,Unpaid,0
+A00163,2026-05-17,C00195,P003,Consultation,canceled,30,75,Paid,0
+A00164,2026-01-18,C00121,P006,Family Therapy,No-Show,60,180,Paid,0
+A00165,2026-04-22,C00051,P006,Individual Therapy,Completed,60,150,Paid,150
+A00166,2026-01-08,C00024,P003,Individual Therapy,Completed,60,150,Paid,150
+A00167,2026-02-07,C00126,P005,Consultation,Completed,30,75,Paid,75
+A00168,2026-02-13,C00090,P001,Consultation,Completed,30,75,Paid,75
+A00169,2026-05-30,C00074,P002,Consultation,Completed,30,75,Paid,75
+A00170,2026-06-20,C00005,P004,Family Therapy,Completed,60,180,Paid,180
+A00171,2026-04-24,C00177,P005,Family Therapy,Completed,60,180,Paid,180
+A00172,2026-03-06,C00234,P003,Couples Therapy,No-Show,60,200,Unpaid,0
+A00173,2026-01-28,C00122,P004,Family Therapy,Completed,60,180,Partial,71.57
+A00174,2026-06-18,C00203,P003,Individual Therapy,Completed,60,150,Paid,150
+A00175,2026-01-13,C00255,P003,Couples Therapy,Completed,60,200,Paid,200
+A00176,2026-06-12,C00098,P005,Family Therapy,Completed,60,180,Paid,180
+A00177,2026-06-18,C00071,P006,Individual Therapy,canceled,60,150,Paid,0
+A00178,2026-03-21,C00226,P001,Family Therapy,Completed,60,180,Paid,180
+A00179,2026-03-17,C00168,P006,Consultation,Completed,30,75,Paid,75
+A00180,2026-05-19,C00188,P005,Family Therapy,canceled,60,180,Paid,0
+A00181,2026-05-04,C00152,P006,Family Therapy,Completed,60,180,Paid,180
+A00182,2026-01-20,C00073,P002,Consultation,No-Show,30,75,Paid,0
+A00183,2026-04-04,C00047,P004,Individual Therapy,Completed,60,150,Paid,150
+A00184,2026-04-05,C00135,P005,Consultation,canceled,30,75,Unpaid,0
+A00185,2026-01-28,C00120,P004,Individual Therapy,Completed,60,150,Unpaid,0
+A00186,2026-03-25,C00114,P006,Individual Therapy,Completed,60,150,Paid,150
+A00187,2026-06-29,C00155,P006,Consultation,Completed,30,75,Paid,75
+A00188,2026-01-10,C00156,P004,Individual Therapy,Completed,60,150,Unpaid,0
+A00189,2026-02-04,C00199,P004,Family Therapy,Completed,60,180,Paid,180
+A00190,2026-05-19,C00215,P005,Couples Therapy,canceled,60,200,Paid,0
+A00191,2026-05-06,C00209,P003,Individual Therapy,Completed,60,150,Paid,150
+A00192,2026-04-24,C00121,P003,Individual Therapy,No-Show,60,150,Paid,0
+A00193,2026-06-15,C00184,P001,Consultation,Completed,30,75,Partial,54.34
+A00194,2026-04-27,C00047,P006,Couples Therapy,Completed,60,200,Paid,200
+A00195,2026-01-06,C00026,P003,Couples Therapy,No-Show,60,200,Paid,0
+A00196,2026-02-22,C00036,P005,Couples Therapy,Completed,60,200,Paid,200
+A00197,2026-03-01,C00169,P002,Individual Therapy,Completed,60,150,Partial,111.56
+A00198,2026-05-19,C00129,P002,Individual Therapy,Completed,60,150,Paid,150
+A00199,2026-01-04,C00184,P002,Family Therapy,Completed,60,180,Paid,180
+A00200,2026-02-02,C00216,P005,Individual Therapy,Completed,60,150,Paid,150
+A00201,2026-04-03,C00263,P005,Individual Therapy,Completed,60,150,Paid,150
+A00202,2026-06-07,C00023,P006,Family Therapy,Completed,60,180,Partial,50.47
+A00203,2026-05-03,C00206,P004,Individual Therapy,Completed,60,150,Unpaid,0
+A00204,2026-01-19,C00042,P003,Couples Therapy,Completed,60,200,Paid,200
+A00205,2026-06-12,C00300,P005,Family Therapy,Completed,60,180,Paid,180
+A00206,2026-03-17,C00233,P005,Consultation,Completed,30,75,Paid,75
+A00207,2026-06-17,C00283,P006,Couples Therapy,Completed,60,200,Unpaid,0
+A00208,2026-04-16,C00174,P004,Consultation,Completed,30,75,Paid,75
+A00209,2026-04-20,C00161,P006,Family Therapy,Completed,60,180,Paid,180
+A00210,2026-05-02,C00035,P001,Individual Therapy,Completed,60,150,Paid,150
+A00211,2026-04-06,C00067,P005,Individual Therapy,Completed,60,150,Paid,150
+A00212,2026-03-26,C00063,P004,Family Therapy,canceled,60,180,Unpaid,0
+A00213,2026-04-19,C00027,P003,Family Therapy,Completed,60,180,Paid,180
+A00214,2026-02-24,C00080,P006,Consultation,Completed,30,75,Paid,75
+A00215,2026-05-23,C00189,P001,Family Therapy,Completed,60,180,Paid,180
+A00216,2026-05-24,C00286,P001,Family Therapy,Completed,60,180,Paid,180
+A00217,2026-03-21,C00174,P003,Individual Therapy,Completed,60,150,Paid,150
+A00218,2026-06-18,C00206,P001,Couples Therapy,Completed,60,200,Partial,59.18
+A00219,2026-05-16,C00111,P004,Consultation,Completed,30,75,Paid,75
+A00220,2026-03-21,C00167,P005,Individual Therapy,canceled,60,150,Paid,0
+A00221,2026-06-08,C00026,P006,Individual Therapy,Completed,60,150,Paid,150
+A00222,2026-05-05,C00227,P004,Family Therapy,Completed,60,180,Paid,180
+A00223,2026-03-30,C00221,P001,Family Therapy,Completed,60,180,Paid,180
+A00224,2026-05-15,C00158,P001,Couples Therapy,Completed,60,200,Paid,200
+A00225,2026-01-02,C00105,P003,Couples Therapy,Completed,60,200,Paid,200
+A00226,2026-03-16,C00168,P001,Individual Therapy,Completed,60,150,Paid,150
+A00227,2026-02-03,C00195,P005,Couples Therapy,Completed,60,200,Paid,200
+A00228,2026-04-01,C00037,P004,Individual Therapy,Completed,60,150,Paid,150
+A00229,2026-01-20,C00161,P005,Consultation,Completed,30,75,Paid,75
+A00230,2026-04-17,C00149,P001,Consultation,Completed,30,75,Paid,75
+A00231,2026-06-08,C00236,P006,Family Therapy,Completed,60,180,Paid,180
+A00232,2026-03-04,C00224,P005,Consultation,Completed,30,75,Paid,75
+A00233,2026-03-21,C00174,P002,Family Therapy,Completed,60,180,Paid,180
+A00234,2026-06-12,C00059,P005,Couples Therapy,canceled,60,200,Paid,0
+A00235,2026-06-15,C00076,P002,Individual Therapy,Completed,60,150,Paid,150
+A00236,2026-06-04,C00079,P006,Individual Therapy,Completed,60,150,Paid,150
+A00237,2026-05-07,C00238,P005,Consultation,Completed,30,75,Unpaid,0
+A00238,2026-06-14,C00166,P006,Family Therapy,Completed,60,180,Paid,180
+A00239,2026-04-24,C00156,P003,Individual Therapy,Completed,60,150,Paid,150
+A00240,2026-04-29,C00232,P001,Individual Therapy,Completed,60,150,Paid,150
+A00241,2026-06-15,C00047,P005,Consultation,Completed,30,75,Paid,75
+A00242,2026-01-11,C00231,P005,Couples Therapy,Completed,60,200,Paid,200
+A00243,2026-02-08,C00032,P004,Individual Therapy,Completed,60,150,Paid,150
+A00244,2026-01-22,C00259,P006,Couples Therapy,Completed,60,200,Paid,200
+A00245,2026-04-23,C00269,P005,Couples Therapy,Completed,60,200,Unpaid,0
+A00246,2026-04-10,C00210,P003,Individual Therapy,Completed,60,150,Paid,150
+A00247,2026-01-17,C00169,P001,Consultation,Completed,30,75,Paid,75
+A00248,2026-06-18,C00077,P003,Individual Therapy,Completed,60,150,Paid,150
+A00249,2026-03-31,C00159,P006,Consultation,Completed,30,75,Paid,75
+A00250,2026-01-22,C00159,P005,Consultation,Completed,30,75,Paid,75
+A00251,2026-02-02,C00270,P001,Consultation,Completed,30,75,Paid,75
+A00252,2026-03-21,C00093,P002,Family Therapy,No-Show,60,180,Paid,0
+A00253,2026-02-27,C00071,P002,Individual Therapy,Completed,60,150,Paid,150
+A00254,2026-05-10,C00277,P006,Individual Therapy,Completed,60,150,Unpaid,0
+A00255,2026-06-08,C00068,P005,Consultation,Completed,30,75,Paid,75
+A00256,2026-06-27,C00085,P006,Consultation,Completed,30,75,Paid,75
+A00257,2026-03-02,C00228,P005,Family Therapy,Completed,60,180,Paid,180
+A00258,2026-03-01,C00274,P002,Family Therapy,No-Show,60,180,Paid,0
+A00259,2026-02-19,C00189,P006,Consultation,Completed,30,75,Paid,75
+A00260,2026-04-08,C00258,P005,Consultation,No-Show,30,75,Paid,0
+A00261,2026-06-04,C00071,P003,Individual Therapy,Completed,60,150,Unpaid,0
+A00262,2026-05-22,C00053,P006,Individual Therapy,Completed,60,150,Paid,150
+A00263,2026-03-11,C00231,P005,Couples Therapy,canceled,60,200,Paid,0
+A00264,2026-02-26,C00231,P003,Individual Therapy,Completed,60,150,Paid,150
+A00265,2026-04-06,C00121,P004,Individual Therapy,Completed,60,150,Paid,150
+A00266,2026-01-26,C00172,P002,Couples Therapy,Completed,60,200,Unpaid,0
+A00267,2026-05-01,C00072,P006,Consultation,Completed,30,75,Paid,75
+A00268,2026-01-21,C00010,P003,Couples Therapy,canceled,60,200,Paid,0
+A00269,2026-06-05,C00271,P004,Individual Therapy,Completed,60,150,Paid,150
+A00270,2026-02-01,C00025,P002,Consultation,Completed,30,75,Paid,75
+A00271,2026-01-17,C00057,P004,Individual Therapy,Completed,60,150,Paid,150
+A00272,2026-02-06,C00150,P004,Individual Therapy,Completed,60,150,Paid,150
+A00273,2026-04-17,C00096,P006,Individual Therapy,Completed,60,150,Paid,150
+A00274,2026-05-15,C00279,P005,Individual Therapy,Completed,60,150,Paid,150
+A00275,2026-06-12,C00199,P003,Family Therapy,Completed,60,180,Paid,180
+A00276,2026-01-18,C00177,P002,Individual Therapy,Completed,60,150,Paid,150
+A00277,2026-03-27,C00069,P001,Family Therapy,Completed,60,180,Paid,180
+A00278,2026-02-14,C00238,P006,Consultation,Completed,30,75,Paid,75
+A00279,2026-01-17,C00235,P001,Family Therapy,Completed,60,180,Paid,180
+A00280,2026-01-11,C00162,P003,Consultation,No-Show,30,75,Paid,0
+A00281,2026-03-06,C00019,P006,Couples Therapy,Completed,60,200,Unpaid,0
+A00282,2026-01-13,C00170,P003,Individual Therapy,Completed,60,150,Paid,150
+A00283,2026-04-13,C00226,P004,Family Therapy,No-Show,60,180,Paid,0
+A00284,2026-05-08,C00189,P005,Family Therapy,Completed,60,180,Paid,180
+A00285,2026-01-21,C00221,P005,Couples Therapy,Completed,60,200,Paid,200
+A00286,2026-01-21,C00168,P006,Family Therapy,Completed,60,180,Paid,180
+A00287,2026-04-20,C00086,P006,Consultation,Completed,30,75,Paid,75
+A00288,2026-04-01,C00223,P003,Individual Therapy,Completed,60,150,Paid,150
+A00289,2026-04-04,C00263,P006,Couples Therapy,No-Show,60,200,Paid,0
+A00290,2026-06-05,C00225,P001,Couples Therapy,Completed,60,200,Paid,200
+A00291,2026-04-04,C00186,P004,Individual Therapy,Completed,60,150,Paid,150
+A00292,2026-04-05,C00191,P004,Individual Therapy,Completed,60,150,Paid,150
+A00293,2026-04-12,C00161,P006,Family Therapy,Completed,60,180,Paid,180
+A00294,2026-02-17,C00256,P005,Consultation,canceled,30,75,Paid,0
+A00295,2026-03-08,C00229,P002,Family Therapy,Completed,60,180,Partial,63.02
+A00296,2026-02-04,C00038,P004,Couples Therapy,canceled,60,200,Paid,0
+A00297,2026-01-23,C00164,P006,Family Therapy,Completed,60,180,Paid,180
+A00298,2026-03-16,C00154,P002,Couples Therapy,Completed,60,200,Paid,200
+A00299,2026-02-01,C00103,P002,Couples Therapy,Completed,60,200,Paid,200
+A00300,2026-05-22,C00294,P003,Consultation,Completed,30,75,Paid,75
+A00301,2026-06-06,C00045,P001,Family Therapy,Completed,60,180,Paid,180
+A00302,2026-05-03,C00270,P004,Consultation,canceled,30,75,Paid,0
+A00303,2026-03-23,C00038,P004,Consultation,Completed,30,75,Paid,75
+A00304,2026-05-22,C00094,P002,Consultation,Completed,30,75,Unpaid,0
+A00305,2026-02-01,C00266,P002,Family Therapy,Completed,60,180,Paid,180
+A00306,2026-02-27,C00178,P005,Family Therapy,canceled,60,180,Paid,0
+A00307,2026-06-12,C00283,P003,Couples Therapy,Completed,60,200,Paid,200
+A00308,2026-01-24,C00258,P006,Couples Therapy,Completed,60,200,Paid,200
+A00309,2026-02-13,C00173,P005,Individual Therapy,canceled,60,150,Paid,0
+A00310,2026-01-12,C00296,P003,Couples Therapy,Completed,60,200,Paid,200
+A00311,2026-06-13,C00016,P004,Family Therapy,Completed,60,180,Paid,180
+A00312,2026-03-04,C00208,P003,Consultation,Completed,30,75,Paid,75
+A00313,2026-04-23,C00213,P004,Consultation,Completed,30,75,Paid,75
+A00314,2026-03-22,C00164,P006,Family Therapy,No-Show,60,180,Paid,0
+A00315,2026-04-05,C00264,P005,Individual Therapy,Completed,60,150,Paid,150
+A00316,2026-03-10,C00231,P002,Couples Therapy,Completed,60,200,Paid,200
+A00317,2026-04-09,C00215,P002,Couples Therapy,Completed,60,200,Unpaid,0
+A00318,2026-03-22,C00098,P002,Consultation,No-Show,30,75,Paid,0
+A00319,2026-03-20,C00255,P001,Individual Therapy,No-Show,60,150,Paid,0
+A00320,2026-03-03,C00111,P005,Family Therapy,Completed,60,180,Paid,180
+A00321,2026-06-02,C00241,P003,Individual Therapy,canceled,60,150,Paid,0
+A00322,2026-03-09,C00188,P004,Family Therapy,Completed,60,180,Paid,180
+A00323,2026-05-24,C00100,P003,Family Therapy,Completed,60,180,Paid,180
+A00324,2026-05-21,C00144,P005,Individual Therapy,Completed,60,150,Paid,150
+A00325,2026-04-06,C00174,P005,Family Therapy,Completed,60,180,Paid,180
+A00326,2026-05-11,C00206,P005,Individual Therapy,Completed,60,150,Paid,150
+A00327,2026-03-27,C00243,P005,Consultation,Completed,30,75,Unpaid,0
+A00328,2026-02-05,C00168,P005,Family Therapy,Completed,60,180,Partial,111.54
+A00329,2026-03-18,C00173,P005,Consultation,Completed,30,75,Paid,75
+A00330,2026-01-05,C00189,P003,Individual Therapy,No-Show,60,150,Paid,0
+A00331,2026-06-26,C00014,P005,Consultation,Completed,30,75,Paid,75
+A00332,2026-05-29,C00296,P002,Individual Therapy,Completed,60,150,Paid,150
+A00333,2026-06-11,C00195,P002,Couples Therapy,Completed,60,200,Unpaid,0
+A00334,2026-01-29,C00098,P001,Consultation,Completed,30,75,Paid,75
+A00335,2026-06-26,C00105,P004,Consultation,canceled,30,75,Paid,0
+A00336,2026-01-16,C00071,P005,Couples Therapy,Completed,60,200,Partial,97.84
+A00337,2026-04-07,C00161,P002,Consultation,canceled,30,75,Paid,0
+A00338,2026-04-01,C00136,P005,Consultation,Completed,30,75,Paid,75
+A00339,2026-05-23,C00153,P002,Family Therapy,Completed,60,180,Paid,180
+A00340,2026-06-26,C00251,P003,Consultation,Completed,30,75,Unpaid,0
+A00341,2026-03-12,C00148,P001,Consultation,canceled,30,75,Paid,0
+A00342,2026-03-30,C00075,P003,Individual Therapy,Completed,60,150,Paid,150
+A00343,2026-03-30,C00227,P006,Family Therapy,Completed,60,180,Paid,180
+A00344,2026-05-18,C00139,P005,Family Therapy,Completed,60,180,Paid,180
+A00345,2026-05-31,C00123,P002,Individual Therapy,Completed,60,150,Paid,150
+A00346,2026-06-13,C00120,P001,Individual Therapy,Completed,60,150,Paid,150
+A00347,2026-01-26,C00071,P001,Couples Therapy,Completed,60,200,Unpaid,0
+A00348,2026-05-02,C00245,P006,Couples Therapy,Completed,60,200,Paid,200
+A00349,2026-03-15,C00031,P001,Couples Therapy,Completed,60,200,Paid,200
+A00350,2026-01-10,C00090,P004,Couples Therapy,canceled,60,200,Paid,0
+A00351,2026-04-12,C00254,P002,Family Therapy,canceled,60,180,Paid,0
+A00352,2026-05-26,C00055,P003,Family Therapy,Completed,60,180,Paid,180
+A00353,2026-05-15,C00253,P002,Consultation,Completed,30,75,Paid,75
+A00354,2026-03-26,C00084,P006,Consultation,Completed,30,75,Paid,75
+A00355,2026-01-04,C00173,P003,Couples Therapy,Completed,60,200,Unpaid,0
+A00356,2026-04-14,C00219,P005,Family Therapy,Completed,60,180,Paid,180
+A00357,2026-02-17,C00072,P004,Family Therapy,canceled,60,180,Paid,0
+A00358,2026-04-09,C00121,P004,Family Therapy,No-Show,60,180,Paid,0
+A00359,2026-05-27,C00006,P003,Family Therapy,Completed,60,180,Paid,180
+A00360,2026-01-31,C00239,P003,Couples Therapy,Completed,60,200,Paid,200
+A00361,2026-06-30,C00160,P006,Individual Therapy,Completed,60,150,Unpaid,0
+A00362,2026-04-05,C00114,P002,Couples Therapy,Completed,60,200,Paid,200
+A00363,2026-06-05,C00192,P004,Consultation,Completed,30,75,Paid,75
+A00364,2026-02-25,C00127,P006,Individual Therapy,Completed,60,150,Paid,150
+A00365,2026-04-03,C00040,P005,Individual Therapy,Completed,60,150,Paid,150
+A00366,2026-05-10,C00104,P005,Couples Therapy,Completed,60,200,Unpaid,0
+A00367,2026-04-24,C00060,P006,Couples Therapy,Completed,60,200,Paid,200
+A00368,2026-05-11,C00229,P001,Consultation,Completed,30,75,Paid,75
+A00369,2026-05-25,C00030,P005,Consultation,Completed,30,75,Paid,75
+A00370,2026-01-06,C00203,P003,Individual Therapy,Completed,60,150,Paid,150
+A00371,2026-01-12,C00217,P003,Individual Therapy,Completed,60,150,Paid,150
+A00372,2026-01-18,C00242,P001,Family Therapy,Completed,60,180,Paid,180
+A00373,2026-06-14,C00216,P003,Consultation,Completed,30,75,Unpaid,0
+A00374,2026-04-07,C00193,P001,Couples Therapy,Completed,60,200,Paid,200
+A00375,2026-02-15,C00276,P004,Couples Therapy,Completed,60,200,Paid,200
+A00376,2026-01-01,C00012,P003,Consultation,Completed,30,75,Paid,75
+A00377,2026-05-17,C00195,P002,Couples Therapy,Completed,60,200,Paid,200
+A00378,2026-02-18,C00058,P001,Consultation,Completed,30,75,Unpaid,0
+A00379,2026-01-05,C00124,P002,Individual Therapy,Completed,60,150,Paid,150
+A00380,2026-06-03,C00025,P002,Individual Therapy,Completed,60,150,Paid,150
+A00381,2026-02-25,C00029,P002,Family Therapy,Completed,60,180,Unpaid,0
+A00382,2026-05-28,C00164,P005,Family Therapy,Completed,60,180,Unpaid,0
+A00383,2026-06-19,C00267,P002,Consultation,Completed,30,75,Paid,75
+A00384,2026-06-01,C00090,P006,Consultation,Completed,30,75,Paid,75
+A00385,2026-03-30,C00196,P005,Family Therapy,Completed,60,180,Paid,180
+A00386,2026-03-18,C00193,P002,Consultation,Completed,30,75,Paid,75
+A00387,2026-02-06,C00238,P001,Consultation,No-Show,30,75,Paid,0
+A00388,2026-02-04,C00199,P002,Family Therapy,Completed,60,180,Paid,180
+A00389,2026-04-26,C00190,P001,Couples Therapy,Completed,60,200,Paid,200
+A00390,2026-06-04,C00021,P001,Couples Therapy,Completed,60,200,Paid,200
+A00391,2026-06-21,C00287,P002,Consultation,Completed,30,75,Unpaid,0
+A00392,2026-03-19,C00008,P002,Couples Therapy,No-Show,60,200,Paid,0
+A00393,2026-05-03,C00125,P006,Couples Therapy,Completed,60,200,Paid,200
+A00394,2026-03-24,C00145,P004,Consultation,Completed,30,75,Paid,75
+A00395,2026-03-08,C00185,P005,Consultation,Completed,30,75,Paid,75
+A00396,2026-05-01,C00164,P002,Family Therapy,Completed,60,180,Paid,180
+A00397,2026-02-26,C00075,P001,Family Therapy,Completed,60,180,Paid,180
+A00398,2026-04-17,C00152,P002,Couples Therapy,Completed,60,200,Paid,200
+A00399,2026-03-04,C00256,P005,Family Therapy,Completed,60,180,Paid,180
+A00400,2026-06-14,C00252,P004,Couples Therapy,Completed,60,200,Paid,200
+A00401,2026-02-05,C00280,P004,Couples Therapy,canceled,60,200,Paid,0
+A00402,2026-06-14,C00031,P005,Individual Therapy,canceled,60,150,Paid,0
+A00403,2026-06-21,C00025,P001,Consultation,Completed,30,75,Paid,75
+A00404,2026-01-18,C00078,P001,Couples Therapy,Completed,60,200,Paid,200
+A00405,2026-06-08,C00248,P006,Consultation,Completed,30,75,Paid,75
+A00406,2026-04-16,C00007,P001,Family Therapy,Completed,60,180,Paid,180
+A00407,2026-05-09,C00221,P002,Individual Therapy,canceled,60,150,Paid,0
+A00408,2026-03-03,C00099,P005,Family Therapy,Completed,60,180,Paid,180
+A00409,2026-04-12,C00041,P003,Consultation,Completed,30,75,Paid,75
+A00410,2026-06-28,C00116,P003,Individual Therapy,Completed,60,150,Unpaid,0
+A00411,2026-01-09,C00048,P004,Consultation,Completed,30,75,Paid,75
+A00412,2026-06-13,C00005,P006,Couples Therapy,Completed,60,200,Paid,200
+A00413,2026-06-15,C00170,P005,Individual Therapy,canceled,60,150,Unpaid,0
+A00414,2026-02-28,C00109,P006,Consultation,Completed,30,75,Unpaid,0
+A00415,2026-06-25,C00144,P005,Individual Therapy,Completed,60,150,Unpaid,0
+A00416,2026-01-05,C00107,P005,Couples Therapy,Completed,60,200,Paid,200
+A00417,2026-04-12,C00040,P003,Couples Therapy,Completed,60,200,Paid,200
+A00418,2026-04-10,C00277,P003,Consultation,Completed,30,75,Paid,75
+A00419,2026-06-26,C00041,P005,Family Therapy,Completed,60,180,Paid,180
+A00420,2026-01-20,C00175,P005,Consultation,No-Show,30,75,Paid,0
+A00421,2026-06-12,C00140,P004,Consultation,Completed,30,75,Paid,75
+A00422,2026-04-07,C00222,P002,Consultation,Completed,30,75,Paid,75
+A00423,2026-03-05,C00038,P001,Family Therapy,Completed,60,180,Paid,180
+A00424,2026-06-12,C00079,P006,Consultation,Completed,30,75,Paid,75
+A00425,2026-01-02,C00158,P004,Family Therapy,Completed,60,180,Paid,180
+A00426,2026-01-23,C00096,P004,Consultation,Completed,30,75,Paid,75
+A00427,2026-01-27,C00014,P001,Family Therapy,Completed,60,180,Paid,180
+A00428,2026-03-25,C00198,P001,Family Therapy,Completed,60,180,Paid,180
+A00429,2026-05-24,C00125,P005,Couples Therapy,Completed,60,200,Paid,200
+A00430,2026-03-10,C00155,P003,Consultation,Completed,30,75,Paid,75
+A00431,2026-03-12,C00216,P003,Consultation,Completed,30,75,Paid,75
+A00432,2026-03-05,C00254,P005,Couples Therapy,Completed,60,200,Paid,200
+A00433,2026-01-02,C00203,P003,Consultation,Completed,30,75,Paid,75
+A00434,2026-03-27,C00221,P006,Couples Therapy,Completed,60,200,Paid,200
+A00435,2026-06-27,C00103,P004,Family Therapy,Completed,60,180,Paid,180
+A00436,2026-03-23,C00150,P006,Consultation,No-Show,30,75,Paid,0
+A00437,2026-03-25,C00193,P003,Consultation,Completed,30,75,Unpaid,0
+A00438,2026-02-21,C00280,P002,Individual Therapy,No-Show,60,150,Paid,0
+A00439,2026-02-23,C00225,P003,Individual Therapy,Completed,60,150,Paid,150
+A00440,2026-04-15,C00256,P002,Family Therapy,Completed,60,180,Paid,180
+A00441,2026-04-19,C00194,P001,Consultation,No-Show,30,75,Paid,0
+A00442,2026-04-13,C00274,P005,Consultation,Completed,30,75,Paid,75
+A00443,2026-04-03,C00275,P005,Individual Therapy,Completed,60,150,Paid,150
+A00444,2026-06-20,C00182,P002,Individual Therapy,Completed,60,150,Paid,150
+A00445,2026-06-15,C00205,P003,Consultation,Completed,30,75,Paid,75
+A00446,2026-02-26,C00262,P006,Couples Therapy,Completed,60,200,Paid,200
+A00447,2026-06-23,C00257,P002,Family Therapy,No-Show,60,180,Paid,0
+A00448,2026-03-17,C00213,P001,Individual Therapy,canceled,60,150,Paid,0
+A00449,2026-03-31,C00160,P003,Consultation,Completed,30,75,Paid,75
+A00450,2026-03-31,C00244,P001,Consultation,Completed,30,75,Paid,75
+A00451,2026-01-18,C00154,P001,Individual Therapy,Completed,60,150,Paid,150
+A00452,2026-01-28,C00085,P006,Couples Therapy,Completed,60,200,Paid,200
+A00453,2026-03-26,C00287,P004,Consultation,Completed,30,75,Paid,75
+A00454,2026-02-17,C00096,P006,Consultation,Completed,30,75,Paid,75
+A00455,2026-02-20,C00231,P005,Consultation,Completed,30,75,Paid,75
+A00456,2026-02-22,C00143,P006,Individual Therapy,Completed,60,150,Paid,150
+A00457,2026-05-18,C00096,P003,Family Therapy,Completed,60,180,Paid,180
+A00458,2026-06-21,C00251,P005,Family Therapy,Completed,60,180,Paid,180
+A00459,2026-05-31,C00059,P003,Family Therapy,canceled,60,180,Paid,0
+A00460,2026-06-22,C00153,P005,Individual Therapy,Completed,60,150,Paid,150
+A00461,2026-03-03,C00157,P001,Couples Therapy,Completed,60,200,Paid,200
+A00462,2026-04-10,C00215,P005,Couples Therapy,Completed,60,200,Paid,200
+A00463,2026-05-05,C00276,P006,Couples Therapy,Completed,60,200,Paid,200
+A00464,2026-02-05,C00096,P003,Consultation,Completed,30,75,Unpaid,0
+A00465,2026-01-03,C00249,P002,Couples Therapy,Completed,60,200,Partial,100.54
+A00466,2026-05-07,C00210,P006,Consultation,Completed,30,75,Paid,75
+A00467,2026-05-06,C00086,P001,Individual Therapy,Completed,60,150,Paid,150
+A00468,2026-01-09,C00141,P002,Family Therapy,Completed,60,180,Paid,180
+A00469,2026-05-07,C00282,P005,Individual Therapy,Completed,60,150,Paid,150
+A00470,2026-05-20,C00188,P005,Individual Therapy,Completed,60,150,Paid,150
+A00471,2026-02-25,C00218,P001,Couples Therapy,Completed,60,200,Partial,94.97
+A00472,2026-03-31,C00045,P004,Individual Therapy,Completed,60,150,Paid,150
+A00473,2026-05-31,C00180,P006,Consultation,Completed,30,75,Paid,75
+A00474,2026-02-22,C00106,P001,Family Therapy,Completed,60,180,Paid,180
+A00475,2026-02-13,C00166,P006,Family Therapy,Completed,60,180,Paid,180
+A00476,2026-05-12,C00049,P002,Consultation,canceled,30,75,Partial,0
+A00477,2026-02-02,C00068,P002,Couples Therapy,Completed,60,200,Paid,200
+A00478,2026-06-23,C00202,P004,Couples Therapy,Completed,60,200,Paid,200
+A00479,2026-04-17,C00193,P004,Individual Therapy,Completed,60,150,Unpaid,0
+A00480,2026-01-24,C00207,P005,Family Therapy,Completed,60,180,Unpaid,0
+A00481,2026-04-27,C00250,P003,Individual Therapy,canceled,60,150,Paid,0
+A00482,2026-01-24,C00235,P006,Family Therapy,canceled,60,180,Paid,0
+A00483,2026-04-12,C00112,P004,Couples Therapy,Completed,60,200,Paid,200
+A00484,2026-03-14,C00173,P005,Couples Therapy,Completed,60,200,Paid,200
+A00485,2026-03-29,C00025,P001,Individual Therapy,Completed,60,150,Paid,150
+A00486,2026-01-05,C00064,P002,Consultation,Completed,30,75,Partial,34.79
+A00487,2026-06-26,C00068,P006,Family Therapy,Completed,60,180,Unpaid,0
+A00488,2026-03-12,C00048,P006,Family Therapy,Completed,60,180,Paid,180
+A00489,2026-06-16,C00085,P001,Consultation,Completed,30,75,Paid,75
+A00490,2026-03-01,C00220,P006,Individual Therapy,Completed,60,150,Paid,150
+A00491,2026-05-03,C00040,P002,Couples Therapy,Completed,60,200,Paid,200
+A00492,2026-01-03,C00176,P001,Consultation,Completed,30,75,Paid,75
+A00493,2026-02-28,C00197,P001,Individual Therapy,Completed,60,150,Paid,150
+A00494,2026-03-18,C00071,P004,Couples Therapy,Completed,60,200,Paid,200
+A00495,2026-01-18,C00272,P005,Individual Therapy,Completed,60,150,Paid,150
+A00496,2026-03-31,C00110,P006,Couples Therapy,canceled,60,200,Paid,0
+A00497,2026-04-24,C00112,P001,Individual Therapy,Completed,60,150,Paid,150
+A00498,2026-04-09,C00180,P004,Family Therapy,Completed,60,180,Paid,180
+A00499,2026-06-15,C00044,P002,Family Therapy,Completed,60,180,Paid,180
+A00500,2026-06-18,C00155,P002,Couples Therapy,Completed,60,200,Paid,200
+A00501,2026-01-14,C00123,P004,Consultation,Completed,30,75,Paid,75
+A00502,2026-06-02,C00037,P005,Individual Therapy,No-Show,60,150,Unpaid,0
+A00503,2026-02-03,C00199,P005,Consultation,Completed,30,75,Paid,75
+A00504,2026-05-01,C00038,P001,Individual Therapy,Completed,60,150,Paid,150
+A00505,2026-01-16,C00204,P005,Family Therapy,Completed,60,180,Paid,180
+A00506,2026-04-17,C00217,P006,Consultation,Completed,30,75,Paid,75
+A00507,2026-06-07,C00079,P003,Individual Therapy,Completed,60,150,Paid,150
+A00508,2026-02-22,C00080,P005,Family Therapy,Completed,60,180,Paid,180
+A00509,2026-06-16,C00034,P003,Consultation,Completed,30,75,Paid,75
+A00510,2026-01-15,C00126,P001,Consultation,Completed,30,75,Paid,75
+A00511,2026-01-15,C00159,P006,Couples Therapy,Completed,60,200,Paid,200
+A00512,2026-06-29,C00006,P002,Consultation,No-Show,30,75,Paid,0
+A00513,2026-03-08,C00086,P003,Couples Therapy,Completed,60,200,Unpaid,0
+A00514,2026-01-31,C00016,P003,Consultation,Completed,30,75,Paid,75
+A00515,2026-05-28,C00040,P004,Consultation,Completed,30,75,Paid,75
+A00516,2026-05-26,C00086,P003,Couples Therapy,Completed,60,200,Paid,200
+A00517,2026-05-27,C00060,P002,Individual Therapy,Completed,60,150,Unpaid,0
+A00518,2026-03-04,C00024,P004,Family Therapy,Completed,60,180,Paid,180
+A00519,2026-01-10,C00284,P006,Consultation,Completed,30,75,Paid,75
+A00520,2026-03-23,C00139,P001,Family Therapy,Completed,60,180,Paid,180
+A00521,2026-01-14,C00092,P002,Individual Therapy,No-Show,60,150,Paid,0
+A00522,2026-04-30,C00145,P003,Family Therapy,Completed,60,180,Paid,180
+A00523,2026-04-05,C00103,P003,Family Therapy,Completed,60,180,Paid,180
+A00524,2026-04-05,C00253,P002,Couples Therapy,Completed,60,200,Unpaid,0
+A00525,2026-01-07,C00120,P005,Family Therapy,Completed,60,180,Paid,180
+A00526,2026-01-03,C00172,P001,Consultation,canceled,30,75,Paid,0
+A00527,2026-01-27,C00106,P005,Couples Therapy,Completed,60,200,Partial,147.26
+A00528,2026-02-06,C00144,P001,Individual Therapy,canceled,60,150,Unpaid,0
+A00529,2026-05-14,C00212,P006,Family Therapy,Completed,60,180,Paid,180
+A00530,2026-05-29,C00049,P005,Couples Therapy,Completed,60,200,Paid,200
+A00531,2026-06-01,C00291,P001,Consultation,Completed,30,75,Paid,75
+A00532,2026-03-16,C00134,P003,Consultation,Completed,30,75,Paid,75
+A00533,2026-03-23,C00232,P003,Couples Therapy,Completed,60,200,Paid,200
+A00534,2026-05-30,C00056,P002,Individual Therapy,Completed,60,150,Paid,150
+A00535,2026-04-15,C00062,P005,Family Therapy,No-Show,60,180,Paid,0
+A00536,2026-03-20,C00238,P003,Individual Therapy,Completed,60,150,Paid,150
+A00537,2026-03-19,C00021,P002,Family Therapy,Completed,60,180,Paid,180
+A00538,2026-04-02,C00203,P005,Individual Therapy,Completed,60,150,Paid,150
+A00539,2026-02-14,C00016,P004,Consultation,Completed,30,75,Paid,75
+A00540,2026-01-25,C00237,P001,Couples Therapy,Completed,60,200,Paid,200
+A00541,2026-02-26,C00067,P002,Consultation,Completed,30,75,Paid,75
+A00542,2026-06-15,C00044,P005,Family Therapy,canceled,60,180,Paid,0
+A00543,2026-01-17,C00102,P006,Consultation,Completed,30,75,Paid,75
+A00544,2026-03-26,C00063,P001,Consultation,Completed,30,75,Unpaid,0
+A00545,2026-04-21,C00203,P004,Individual Therapy,Completed,60,150,Paid,150
+A00546,2026-04-01,C00110,P002,Family Therapy,Completed,60,180,Unpaid,0
+A00547,2026-01-09,C00126,P006,Family Therapy,Completed,60,180,Unpaid,0
+A00548,2026-05-03,C00032,P001,Family Therapy,Completed,60,180,Paid,180
+A00549,2026-06-14,C00270,P002,Individual Therapy,No-Show,60,150,Paid,0
+A00550,2026-04-02,C00246,P005,Consultation,Completed,30,75,Paid,75
+A00551,2026-03-24,C00199,P003,Couples Therapy,Completed,60,200,Paid,200
+A00552,2026-01-08,C00144,P001,Consultation,Completed,30,75,Paid,75
+A00553,2026-03-01,C00082,P001,Couples Therapy,Completed,60,200,Paid,200
+A00554,2026-01-15,C00113,P005,Consultation,Completed,30,75,Paid,75
+A00555,2026-02-14,C00091,P002,Family Therapy,Completed,60,180,Paid,180
+A00556,2026-06-01,C00015,P006,Family Therapy,No-Show,60,180,Paid,0
+A00557,2026-05-25,C00097,P004,Family Therapy,Completed,60,180,Paid,180
+A00558,2026-01-15,C00120,P005,Couples Therapy,Completed,60,200,Paid,200
+A00559,2026-03-26,C00104,P002,Family Therapy,Completed,60,180,Unpaid,0
+A00560,2026-03-24,C00031,P001,Couples Therapy,Completed,60,200,Unpaid,0
+A00561,2026-01-29,C00270,P003,Individual Therapy,Completed,60,150,Unpaid,0
+A00562,2026-04-12,C00052,P003,Family Therapy,Completed,60,180,Partial,110.91
+A00563,2026-04-22,C00250,P006,Family Therapy,Completed,60,180,Partial,107.42
+A00564,2026-06-07,C00183,P002,Couples Therapy,Completed,60,200,Paid,200
+A00565,2026-03-17,C00066,P002,Individual Therapy,No-Show,60,150,Unpaid,0
+A00566,2026-04-11,C00291,P001,Couples Therapy,Completed,60,200,Unpaid,0
+A00567,2026-06-06,C00114,P006,Individual Therapy,canceled,60,150,Paid,0
+A00568,2026-01-20,C00122,P003,Family Therapy,Completed,60,180,Unpaid,0
+A00569,2026-01-23,C00172,P004,Individual Therapy,Completed,60,150,Paid,150
+A00570,2026-01-18,C00180,P003,Individual Therapy,Completed,60,150,Paid,150
+A00571,2026-04-23,C00215,P002,Consultation,Completed,30,75,Paid,75
+A00572,2026-05-20,C00193,P001,Consultation,Completed,30,75,Paid,75
+A00573,2026-06-25,C00116,P002,Consultation,Completed,30,75,Paid,75
+A00574,2026-03-17,C00011,P003,Family Therapy,No-Show,60,180,Paid,0
+A00575,2026-02-13,C00193,P002,Individual Therapy,Completed,60,150,Unpaid,0
+A00576,2026-01-24,C00174,P005,Consultation,Completed,30,75,Paid,75
+A00577,2026-06-17,C00085,P005,Consultation,Completed,30,75,Paid,75
+A00578,2026-02-22,C00098,P004,Family Therapy,Completed,60,180,Paid,180
+A00579,2026-01-25,C00026,P004,Consultation,Completed,30,75,Paid,75
+A00580,2026-04-20,C00045,P003,Consultation,Completed,30,75,Paid,75
+A00581,2026-02-13,C00150,P001,Consultation,canceled,30,75,Paid,0
+A00582,2026-04-12,C00242,P004,Family Therapy,Completed,60,180,Paid,180
+A00583,2026-02-17,C00190,P004,Family Therapy,Completed,60,180,Paid,180
+A00584,2026-04-23,C00239,P003,Couples Therapy,canceled,60,200,Paid,0
+A00585,2026-02-08,C00050,P001,Family Therapy,Completed,60,180,Paid,180
+A00586,2026-05-31,C00117,P005,Individual Therapy,canceled,60,150,Paid,0
+A00587,2026-04-18,C00275,P006,Consultation,Completed,30,75,Paid,75
+A00588,2026-03-18,C00041,P004,Individual Therapy,Completed,60,150,Unpaid,0
+A00589,2026-05-27,C00076,P001,Consultation,Completed,30,75,Partial,55.21
+A00590,2026-02-19,C00065,P001,Consultation,Completed,30,75,Paid,75
+A00591,2026-02-21,C00076,P005,Family Therapy,Completed,60,180,Paid,180
+A00592,2026-01-18,C00045,P004,Consultation,Completed,30,75,Unpaid,0
+A00593,2026-05-14,C00235,P001,Consultation,Completed,30,75,Paid,75
+A00594,2026-05-26,C00299,P001,Individual Therapy,Completed,60,150,Paid,150
+A00595,2026-03-15,C00275,P003,Consultation,Completed,30,75,Paid,75
+A00596,2026-05-27,C00243,P001,Couples Therapy,Completed,60,200,Paid,200
+A00597,2026-06-05,C00206,P001,Consultation,canceled,30,75,Paid,0
+A00598,2026-03-02,C00026,P006,Consultation,canceled,30,75,Unpaid,0
+A00599,2026-01-06,C00173,P003,Family Therapy,Completed,60,180,Paid,180
+A00600,2026-06-28,C00051,P002,Couples Therapy,Completed,60,200,Paid,200
+A00601,2026-03-24,C00138,P006,Consultation,Completed,30,75,Paid,75
+A00602,2026-04-24,C00109,P004,Consultation,Completed,30,75,Unpaid,0
+A00603,2026-01-15,C00264,P002,Individual Therapy,Completed,60,150,Paid,150
+A00604,2026-02-04,C00269,P005,Individual Therapy,Completed,60,150,Unpaid,0
+A00605,2026-02-21,C00030,P002,Individual Therapy,Completed,60,150,Unpaid,0
+A00606,2026-06-30,C00102,P003,Family Therapy,canceled,60,180,Paid,0
+A00607,2026-06-12,C00064,P006,Individual Therapy,Completed,60,150,Paid,150
+A00608,2026-04-25,C00091,P004,Family Therapy,Completed,60,180,Paid,180
+A00609,2026-03-08,C00047,P003,Individual Therapy,Completed,60,150,Paid,150
+A00610,2026-05-27,C00110,P002,Couples Therapy,Completed,60,200,Paid,200
+A00611,2026-04-15,C00263,P001,Individual Therapy,Completed,60,150,Paid,150
+A00612,2026-02-14,C00005,P002,Family Therapy,Completed,60,180,Unpaid,0
+A00613,2026-06-14,C00141,P004,Consultation,canceled,30,75,Paid,0
+A00614,2026-02-25,C00239,P003,Consultation,Completed,30,75,Paid,75
+A00615,2026-06-19,C00192,P005,Family Therapy,Completed,60,180,Paid,180
+A00616,2026-01-17,C00173,P003,Family Therapy,canceled,60,180,Paid,0
+A00617,2026-06-16,C00153,P002,Couples Therapy,Completed,60,200,Paid,200
+A00618,2026-01-15,C00207,P006,Family Therapy,Completed,60,180,Paid,180
+A00619,2026-06-17,C00255,P003,Family Therapy,canceled,60,180,Paid,0
+A00620,2026-01-10,C00299,P006,Couples Therapy,Completed,60,200,Paid,200
+A00621,2026-06-25,C00274,P006,Consultation,canceled,30,75,Paid,0
+A00622,2026-05-10,C00154,P002,Couples Therapy,Completed,60,200,Paid,200
+A00623,2026-03-08,C00287,P002,Family Therapy,Completed,60,180,Paid,180
+A00624,2026-02-27,C00158,P004,Family Therapy,Completed,60,180,Paid,180
+A00625,2026-04-29,C00061,P004,Individual Therapy,canceled,60,150,Paid,0
+A00626,2026-06-08,C00037,P004,Couples Therapy,Completed,60,200,Unpaid,0
+A00627,2026-04-08,C00272,P003,Consultation,Completed,30,75,Unpaid,0
+A00628,2026-02-05,C00103,P003,Consultation,No-Show,30,75,Unpaid,0
+A00629,2026-04-28,C00074,P003,Couples Therapy,Completed,60,200,Paid,200
+A00630,2026-06-11,C00091,P003,Individual Therapy,Completed,60,150,Paid,150
+A00631,2026-02-13,C00296,P002,Consultation,Completed,30,75,Paid,75
+A00632,2026-02-03,C00223,P006,Consultation,Completed,30,75,Partial,33.12
+A00633,2026-01-10,C00274,P002,Family Therapy,No-Show,60,180,Unpaid,0
+A00634,2026-05-16,C00098,P001,Individual Therapy,Completed,60,150,Paid,150
+A00635,2026-06-27,C00177,P003,Couples Therapy,Completed,60,200,Paid,200
+A00636,2026-03-20,C00086,P001,Individual Therapy,Completed,60,150,Paid,150
+A00637,2026-05-14,C00269,P003,Consultation,canceled,30,75,Partial,0
+A00638,2026-05-06,C00184,P002,Couples Therapy,No-Show,60,200,Unpaid,0
+A00639,2026-04-14,C00010,P002,Couples Therapy,Completed,60,200,Paid,200
+A00640,2026-01-06,C00259,P002,Individual Therapy,Completed,60,150,Paid,150
+A00641,2026-01-10,C00193,P006,Family Therapy,Completed,60,180,Paid,180
+A00642,2026-06-02,C00025,P006,Individual Therapy,Completed,60,150,Paid,150
+A00643,2026-06-26,C00060,P004,Consultation,Completed,30,75,Paid,75
+A00644,2026-05-02,C00079,P002,Individual Therapy,Completed,60,150,Paid,150
+A00645,2026-06-19,C00267,P003,Couples Therapy,Completed,60,200,Unpaid,0
+A00646,2026-05-11,C00061,P003,Individual Therapy,Completed,60,150,Paid,150
+A00647,2026-06-05,C00103,P003,Couples Therapy,Completed,60,200,Paid,200
+A00648,2026-02-11,C00021,P005,Consultation,canceled,30,75,Paid,0
+A00649,2026-05-04,C00170,P002,Individual Therapy,Completed,60,150,Paid,150
+A00650,2026-01-29,C00294,P006,Consultation,Completed,30,75,Paid,75
+A00651,2026-05-11,C00039,P006,Individual Therapy,canceled,60,150,Paid,0
+A00652,2026-04-27,C00152,P003,Consultation,Completed,30,75,Paid,75
+A00653,2026-01-11,C00149,P003,Family Therapy,Completed,60,180,Paid,180
+A00654,2026-01-12,C00005,P002,Couples Therapy,Completed,60,200,Unpaid,0
+A00655,2026-06-09,C00138,P006,Individual Therapy,Completed,60,150,Paid,150
+A00656,2026-01-30,C00206,P004,Consultation,Completed,30,75,Paid,75
+A00657,2026-05-03,C00216,P006,Couples Therapy,Completed,60,200,Paid,200
+A00658,2026-01-16,C00082,P001,Consultation,canceled,30,75,Paid,0
+A00659,2026-05-26,C00225,P002,Consultation,Completed,30,75,Paid,75
+A00660,2026-06-25,C00067,P004,Consultation,Completed,30,75,Paid,75
+A00661,2026-01-12,C00033,P003,Family Therapy,Completed,60,180,Unpaid,0
+A00662,2026-05-15,C00296,P006,Couples Therapy,No-Show,60,200,Paid,0
+A00663,2026-03-28,C00266,P005,Individual Therapy,Completed,60,150,Paid,150
+A00664,2026-05-04,C00178,P006,Consultation,Completed,30,75,Paid,75
+A00665,2026-06-06,C00028,P001,Couples Therapy,Completed,60,200,Paid,200
+A00666,2026-05-07,C00085,P001,Consultation,Completed,30,75,Paid,75
+A00667,2026-03-13,C00026,P005,Couples Therapy,Completed,60,200,Paid,200
+A00668,2026-03-02,C00041,P004,Consultation,Completed,30,75,Paid,75
+A00669,2026-05-08,C00229,P003,Individual Therapy,No-Show,60,150,Paid,0
+A00670,2026-01-05,C00053,P004,Consultation,Completed,30,75,Paid,75
+A00671,2026-01-24,C00156,P005,Couples Therapy,Completed,60,200,Paid,200
+A00672,2026-03-29,C00187,P001,Couples Therapy,canceled,60,200,Paid,0
+A00673,2026-06-08,C00243,P006,Family Therapy,Completed,60,180,Paid,180
+A00674,2026-06-18,C00114,P001,Family Therapy,Completed,60,180,Paid,180
+A00675,2026-03-16,C00281,P005,Family Therapy,Completed,60,180,Paid,180
+A00676,2026-02-12,C00253,P002,Consultation,Completed,30,75,Paid,75
+A00677,2026-02-18,C00062,P004,Couples Therapy,Completed,60,200,Paid,200
+A00678,2026-03-28,C00056,P004,Individual Therapy,canceled,60,150,Paid,0
+A00679,2026-05-31,C00064,P004,Consultation,Completed,30,75,Partial,23.8
+A00680,2026-05-08,C00003,P005,Individual Therapy,Completed,60,150,Paid,150
+A00681,2026-05-30,C00248,P005,Couples Therapy,Completed,60,200,Paid,200
+A00682,2026-02-02,C00054,P004,Family Therapy,Completed,60,180,Paid,180
+A00683,2026-06-05,C00128,P003,Consultation,No-Show,30,75,Partial,0
+A00684,2026-02-04,C00071,P004,Family Therapy,canceled,60,180,Paid,0
+A00685,2026-03-22,C00284,P006,Couples Therapy,Completed,60,200,Paid,200
+A00686,2026-03-16,C00177,P006,Couples Therapy,No-Show,60,200,Paid,0
+A00687,2026-02-15,C00258,P005,Family Therapy,Completed,60,180,Paid,180
+A00688,2026-05-24,C00246,P005,Consultation,Completed,30,75,Unpaid,0
+A00689,2026-05-17,C00147,P004,Individual Therapy,Completed,60,150,Paid,150
+A00690,2026-02-07,C00028,P006,Individual Therapy,Completed,60,150,Paid,150
+A00691,2026-02-11,C00147,P006,Family Therapy,Completed,60,180,Paid,180
+A00692,2026-03-17,C00105,P005,Individual Therapy,Completed,60,150,Paid,150
+A00693,2026-06-07,C00288,P002,Consultation,Completed,30,75,Paid,75
+A00694,2026-06-28,C00148,P006,Individual Therapy,canceled,60,150,Paid,0
+A00695,2026-06-25,C00161,P005,Individual Therapy,Completed,60,150,Paid,150
+A00696,2026-06-08,C00227,P002,Family Therapy,Completed,60,180,Paid,180
+A00697,2026-06-04,C00101,P006,Couples Therapy,Completed,60,200,Paid,200
+A00698,2026-06-24,C00039,P002,Couples Therapy,Completed,60,200,Paid,200
+A00699,2026-01-11,C00220,P003,Family Therapy,Completed,60,180,Paid,180
+A00700,2026-03-07,C00003,P003,Consultation,Completed,30,75,Paid,75
+A00701,2026-02-09,C00166,P005,Individual Therapy,Completed,60,150,Paid,150
+A00702,2026-06-19,C00155,P004,Family Therapy,Completed,60,180,Paid,180
+A00703,2026-05-15,C00113,P002,Individual Therapy,Completed,60,150,Paid,150
+A00704,2026-05-20,C00275,P004,Individual Therapy,Completed,60,150,Unpaid,0
+A00705,2026-06-19,C00170,P003,Family Therapy,Completed,60,180,Partial,100.65
+A00706,2026-05-02,C00288,P006,Individual Therapy,Completed,60,150,Paid,150
+A00707,2026-03-03,C00125,P001,Family Therapy,Completed,60,180,Paid,180
+A00708,2026-01-30,C00198,P003,Family Therapy,Completed,60,180,Paid,180
+A00709,2026-04-06,C00264,P005,Consultation,Completed,30,75,Paid,75
+A00710,2026-06-16,C00099,P003,Individual Therapy,No-Show,60,150,Paid,0
+A00711,2026-05-18,C00274,P001,Individual Therapy,Completed,60,150,Paid,150
+A00712,2026-02-24,C00218,P001,Couples Therapy,Completed,60,200,Paid,200
+A00713,2026-04-22,C00037,P006,Couples Therapy,Completed,60,200,Paid,200
+A00714,2026-01-10,C00045,P001,Individual Therapy,Completed,60,150,Paid,150
+A00715,2026-01-19,C00295,P002,Family Therapy,Completed,60,180,Paid,180
+A00716,2026-04-14,C00222,P003,Individual Therapy,Completed,60,150,Paid,150
+A00717,2026-01-02,C00033,P006,Individual Therapy,Completed,60,150,Paid,150
+A00718,2026-05-09,C00055,P003,Family Therapy,Completed,60,180,Paid,180
+A00719,2026-04-23,C00196,P004,Individual Therapy,Completed,60,150,Paid,150
+A00720,2026-02-04,C00201,P005,Family Therapy,No-Show,60,180,Paid,0
+A00721,2026-06-23,C00192,P001,Couples Therapy,Completed,60,200,Paid,200
+A00722,2026-06-02,C00202,P005,Individual Therapy,Completed,60,150,Paid,150
+A00723,2026-03-30,C00109,P004,Couples Therapy,Completed,60,200,Paid,200
+A00724,2026-03-06,C00100,P001,Couples Therapy,Completed,60,200,Paid,200
+A00725,2026-01-14,C00282,P004,Individual Therapy,Completed,60,150,Paid,150
+A00726,2026-01-26,C00102,P006,Consultation,No-Show,30,75,Paid,0
+A00727,2026-06-21,C00121,P001,Family Therapy,Completed,60,180,Unpaid,0
+A00728,2026-03-23,C00249,P004,Family Therapy,Completed,60,180,Paid,180
+A00729,2026-05-30,C00079,P005,Family Therapy,Completed,60,180,Partial,60.18
+A00730,2026-03-22,C00127,P002,Consultation,Completed,30,75,Paid,75
+A00731,2026-06-23,C00170,P004,Consultation,Completed,30,75,Paid,75
+A00732,2026-05-05,C00283,P001,Couples Therapy,Completed,60,200,Paid,200
+A00733,2026-03-13,C00072,P005,Couples Therapy,Completed,60,200,Unpaid,0
+A00734,2026-01-20,C00039,P001,Individual Therapy,Completed,60,150,Paid,150
+A00735,2026-06-01,C00109,P001,Family Therapy,Completed,60,180,Partial,87.49
+A00736,2026-02-08,C00188,P004,Couples Therapy,canceled,60,200,Paid,0
+A00737,2026-03-16,C00069,P004,Individual Therapy,Completed,60,150,Paid,150
+A00738,2026-06-19,C00123,P005,Couples Therapy,Completed,60,200,Paid,200
+A00739,2026-02-10,C00092,P005,Couples Therapy,Completed,60,200,Paid,200
+A00740,2026-04-02,C00021,P002,Consultation,Completed,30,75,Paid,75
+A00741,2026-03-01,C00022,P006,Couples Therapy,Completed,60,200,Paid,200
+A00742,2026-04-10,C00241,P004,Individual Therapy,Completed,60,150,Paid,150
+A00743,2026-01-27,C00267,P006,Family Therapy,canceled,60,180,Paid,0
+A00744,2026-05-20,C00292,P002,Consultation,Completed,30,75,Paid,75
+A00745,2026-06-17,C00040,P005,Family Therapy,Completed,60,180,Unpaid,0
+A00746,2026-05-13,C00208,P003,Family Therapy,Completed,60,180,Paid,180
+A00747,2026-06-04,C00004,P005,Couples Therapy,Completed,60,200,Paid,200
+A00748,2026-05-12,C00144,P002,Couples Therapy,Completed,60,200,Paid,200
+A00749,2026-01-31,C00118,P004,Family Therapy,Completed,60,180,Paid,180
+A00750,2026-05-03,C00246,P002,Couples Therapy,Completed,60,200,Paid,200
+A00751,2026-03-04,C00023,P002,Couples Therapy,Completed,60,200,Paid,200
+A00752,2026-05-27,C00076,P001,Couples Therapy,Completed,60,200,Paid,200
+A00753,2026-04-14,C00289,P006,Individual Therapy,canceled,60,150,Paid,0
+A00754,2026-03-14,C00044,P002,Consultation,Completed,30,75,Paid,75
+A00755,2026-05-04,C00088,P002,Consultation,Completed,30,75,Paid,75
+A00756,2026-02-16,C00262,P003,Couples Therapy,Completed,60,200,Paid,200
+A00757,2026-04-27,C00036,P002,Consultation,Completed,30,75,Paid,75
+A00758,2026-02-21,C00268,P005,Consultation,canceled,30,75,Paid,0
+A00759,2026-02-15,C00244,P005,Individual Therapy,canceled,60,150,Paid,0
+A00760,2026-01-31,C00048,P004,Couples Therapy,canceled,60,200,Paid,0
+A00761,2026-01-01,C00221,P005,Consultation,Completed,30,75,Paid,75
+A00762,2026-05-16,C00220,P002,Consultation,Completed,30,75,Paid,75
+A00763,2026-05-31,C00295,P001,Consultation,Completed,30,75,Paid,75
+A00764,2026-03-01,C00043,P003,Consultation,Completed,30,75,Paid,75
+A00765,2026-01-02,C00296,P005,Individual Therapy,Completed,60,150,Paid,150
+A00766,2026-02-22,C00162,P004,Family Therapy,Completed,60,180,Paid,180
+A00767,2026-05-30,C00130,P003,Consultation,Completed,30,75,Paid,75
+A00768,2026-06-24,C00204,P002,Consultation,Completed,30,75,Paid,75
+A00769,2026-02-15,C00190,P005,Consultation,Completed,30,75,Paid,75
+A00770,2026-03-30,C00204,P006,Couples Therapy,canceled,60,200,Paid,0
+A00771,2026-02-28,C00229,P006,Couples Therapy,Completed,60,200,Paid,200
+A00772,2026-03-28,C00282,P005,Individual Therapy,Completed,60,150,Partial,37.9
+A00773,2026-01-24,C00075,P004,Consultation,Completed,30,75,Paid,75
+A00774,2026-04-05,C00041,P005,Individual Therapy,Completed,60,150,Unpaid,0
+A00775,2026-04-13,C00267,P003,Individual Therapy,No-Show,60,150,Paid,0
+A00776,2026-06-13,C00254,P004,Individual Therapy,Completed,60,150,Paid,150
+A00777,2026-05-13,C00147,P002,Individual Therapy,Completed,60,150,Paid,150
+A00778,2026-06-28,C00119,P005,Couples Therapy,Completed,60,200,Paid,200
+A00779,2026-06-17,C00001,P002,Individual Therapy,No-Show,60,150,Paid,0
+A00780,2026-04-01,C00203,P004,Couples Therapy,Completed,60,200,Paid,200
+A00781,2026-01-18,C00047,P005,Family Therapy,Completed,60,180,Paid,180
+A00782,2026-05-30,C00179,P003,Family Therapy,Completed,60,180,Partial,85.93
+A00783,2026-04-14,C00295,P001,Family Therapy,Completed,60,180,Paid,180
+A00784,2026-05-24,C00038,P005,Family Therapy,Completed,60,180,Paid,180
+A00785,2026-05-12,C00132,P005,Family Therapy,Completed,60,180,Partial,95.69
+A00786,2026-03-04,C00174,P004,Consultation,canceled,30,75,Unpaid,0
+A00787,2026-05-04,C00060,P003,Individual Therapy,Completed,60,150,Paid,150
+A00788,2026-02-26,C00118,P003,Consultation,No-Show,30,75,Paid,0
+A00789,2026-01-03,C00135,P002,Family Therapy,Completed,60,180,Paid,180
+A00790,2026-03-29,C00039,P005,Couples Therapy,Completed,60,200,Paid,200
+A00791,2026-05-27,C00138,P002,Couples Therapy,Completed,60,200,Paid,200
+A00792,2026-03-03,C00136,P002,Couples Therapy,Completed,60,200,Paid,200
+A00793,2026-06-08,C00183,P002,Individual Therapy,Completed,60,150,Paid,150
+A00794,2026-06-19,C00253,P005,Individual Therapy,Completed,60,150,Paid,150
+A00795,2026-01-11,C00247,P003,Family Therapy,Completed,60,180,Partial,125.73
+A00796,2026-03-12,C00252,P002,Family Therapy,Completed,60,180,Paid,180
+A00797,2026-02-02,C00028,P005,Consultation,Completed,30,75,Paid,75
+A00798,2026-05-09,C00178,P004,Couples Therapy,Completed,60,200,Paid,200
+A00799,2026-05-13,C00236,P003,Individual Therapy,Completed,60,150,Paid,150
+A00800,2026-05-29,C00052,P003,Family Therapy,Completed,60,180,Paid,180
+A00801,2026-05-21,C00135,P002,Family Therapy,Completed,60,180,Paid,180
+A00802,2026-04-04,C00095,P004,Consultation,Completed,30,75,Paid,75
+A00803,2026-04-06,C00187,P004,Family Therapy,Completed,60,180,Paid,180
+A00804,2026-05-28,C00118,P001,Family Therapy,Completed,60,180,Paid,180
+A00805,2026-04-08,C00101,P002,Couples Therapy,Completed,60,200,Paid,200
+A00806,2026-04-18,C00256,P002,Family Therapy,Completed,60,180,Paid,180
+A00807,2026-05-24,C00291,P001,Consultation,Completed,30,75,Paid,75
+A00808,2026-02-25,C00131,P004,Individual Therapy,Completed,60,150,Paid,150
+A00809,2026-04-03,C00185,P005,Family Therapy,Completed,60,180,Paid,180
+A00810,2026-03-31,C00102,P005,Couples Therapy,No-Show,60,200,Paid,0
+A00811,2026-03-25,C00262,P004,Consultation,canceled,30,75,Paid,0
+A00812,2026-03-15,C00238,P006,Couples Therapy,canceled,60,200,Paid,0
+A00813,2026-03-28,C00216,P006,Consultation,canceled,30,75,Paid,0
+A00814,2026-02-11,C00176,P002,Family Therapy,Completed,60,180,Paid,180
+A00815,2026-03-10,C00203,P003,Consultation,Completed,30,75,Unpaid,0
+A00816,2026-05-31,C00267,P004,Consultation,Completed,30,75,Unpaid,0
+A00817,2026-02-02,C00121,P006,Family Therapy,No-Show,60,180,Paid,0
+A00818,2026-01-21,C00108,P002,Consultation,Completed,30,75,Paid,75
+A00819,2026-05-02,C00281,P001,Individual Therapy,Completed,60,150,Paid,150
+A00820,2026-01-22,C00054,P003,Couples Therapy,Completed,60,200,Unpaid,0
+A00821,2026-04-10,C00159,P002,Couples Therapy,Completed,60,200,Paid,200
+A00822,2026-02-02,C00068,P005,Couples Therapy,Completed,60,200,Paid,200
+A00823,2026-03-25,C00244,P004,Family Therapy,Completed,60,180,Paid,180
+A00824,2026-06-28,C00277,P002,Consultation,Completed,30,75,Paid,75
+A00825,2026-05-25,C00223,P005,Family Therapy,canceled,60,180,Paid,0
+A00826,2026-02-28,C00046,P004,Family Therapy,Completed,60,180,Paid,180
+A00827,2026-03-19,C00006,P001,Couples Therapy,Completed,60,200,Paid,200
+A00828,2026-01-03,C00252,P004,Family Therapy,Completed,60,180,Paid,180
+A00829,2026-03-16,C00119,P001,Family Therapy,Completed,60,180,Unpaid,0
+A00830,2026-04-22,C00203,P002,Couples Therapy,Completed,60,200,Paid,200
+A00831,2026-04-07,C00113,P003,Individual Therapy,Completed,60,150,Paid,150
+A00832,2026-06-06,C00140,P003,Family Therapy,Completed,60,180,Unpaid,0
+A00833,2026-02-16,C00070,P003,Individual Therapy,Completed,60,150,Paid,150
+A00834,2026-03-11,C00252,P002,Family Therapy,Completed,60,180,Paid,180
+A00835,2026-05-17,C00012,P002,Individual Therapy,Completed,60,150,Paid,150
+A00836,2026-04-23,C00005,P002,Individual Therapy,Completed,60,150,Paid,150
+A00837,2026-03-29,C00216,P003,Consultation,No-Show,30,75,Paid,0
+A00838,2026-01-09,C00170,P001,Couples Therapy,Completed,60,200,Paid,200
+A00839,2026-01-19,C00279,P004,Couples Therapy,Completed,60,200,Paid,200
+A00840,2026-04-08,C00007,P001,Couples Therapy,Completed,60,200,Partial,74.72
+A00841,2026-01-09,C00102,P004,Individual Therapy,Completed,60,150,Partial,72.96
+A00842,2026-06-24,C00160,P003,Couples Therapy,Completed,60,200,Paid,200
+A00843,2026-05-21,C00267,P001,Family Therapy,Completed,60,180,Paid,180
+A00844,2026-04-03,C00027,P006,Couples Therapy,No-Show,60,200,Paid,0
+A00845,2026-04-22,C00167,P001,Couples Therapy,Completed,60,200,Paid,200
+A00846,2026-04-12,C00125,P001,Individual Therapy,Completed,60,150,Paid,150
+A00847,2026-06-26,C00080,P003,Individual Therapy,Completed,60,150,Paid,150
+A00848,2026-06-25,C00174,P006,Individual Therapy,Completed,60,150,Paid,150
+A00849,2026-06-29,C00275,P001,Couples Therapy,Completed,60,200,Paid,200
+A00850,2026-05-23,C00178,P004,Couples Therapy,Completed,60,200,Paid,200
+A00851,2026-02-04,C00129,P001,Consultation,Completed,30,75,Paid,75
+A00852,2026-05-19,C00251,P002,Couples Therapy,Completed,60,200,Paid,200
+A00853,2026-04-30,C00141,P005,Couples Therapy,Completed,60,200,Paid,200
+A00854,2026-03-17,C00135,P005,Family Therapy,Completed,60,180,Paid,180
+A00855,2026-05-10,C00195,P006,Couples Therapy,canceled,60,200,Paid,0
+A00856,2026-04-04,C00123,P003,Individual Therapy,Completed,60,150,Paid,150
+A00857,2026-04-10,C00098,P005,Consultation,Completed,30,75,Paid,75
+A00858,2026-03-14,C00166,P004,Family Therapy,Completed,60,180,Paid,180
+A00859,2026-01-18,C00023,P002,Couples Therapy,canceled,60,200,Paid,0
+A00860,2026-05-05,C00099,P001,Individual Therapy,Completed,60,150,Paid,150
+A00861,2026-06-18,C00251,P005,Family Therapy,Completed,60,180,Paid,180
+A00862,2026-01-19,C00007,P002,Consultation,canceled,30,75,Paid,0
+A00863,2026-04-30,C00032,P003,Consultation,canceled,30,75,Paid,0
+A00864,2026-01-15,C00137,P005,Individual Therapy,Completed,60,150,Paid,150
+A00865,2026-01-20,C00111,P005,Individual Therapy,Completed,60,150,Paid,150
+A00866,2026-04-09,C00098,P002,Couples Therapy,Completed,60,200,Unpaid,0
+A00867,2026-05-23,C00286,P004,Individual Therapy,Completed,60,150,Paid,150
+A00868,2026-06-22,C00235,P006,Consultation,canceled,30,75,Paid,0
+A00869,2026-02-16,C00282,P004,Family Therapy,Completed,60,180,Paid,180
+A00870,2026-06-03,C00227,P003,Family Therapy,Completed,60,180,Partial,121.04
+A00871,2026-04-16,C00221,P006,Family Therapy,Completed,60,180,Paid,180
+A00872,2026-02-24,C00193,P005,Family Therapy,Completed,60,180,Paid,180
+A00873,2026-04-12,C00001,P006,Individual Therapy,No-Show,60,150,Paid,0
+A00874,2026-05-13,C00070,P003,Individual Therapy,Completed,60,150,Paid,150
+A00875,2026-03-22,C00012,P006,Family Therapy,canceled,60,180,Paid,0
+A00876,2026-05-27,C00293,P002,Individual Therapy,Completed,60,150,Paid,150
+A00877,2026-02-05,C00136,P003,Couples Therapy,Completed,60,200,Paid,200
+A00878,2026-01-24,C00293,P004,Couples Therapy,Completed,60,200,Paid,200
+A00879,2026-05-04,C00089,P004,Individual Therapy,Completed,60,150,Paid,150
+A00880,2026-05-28,C00196,P001,Individual Therapy,canceled,60,150,Paid,0
+A00881,2026-04-22,C00214,P001,Couples Therapy,Completed,60,200,Paid,200
+A00882,2026-01-03,C00196,P001,Family Therapy,Completed,60,180,Paid,180
+A00883,2026-05-25,C00077,P003,Couples Therapy,Completed,60,200,Paid,200
+A00884,2026-04-11,C00229,P005,Individual Therapy,Completed,60,150,Paid,150
+A00885,2026-04-11,C00076,P002,Family Therapy,Completed,60,180,Paid,180
+A00886,2026-01-13,C00281,P004,Family Therapy,Completed,60,180,Paid,180
+A00887,2026-06-28,C00067,P002,Consultation,Completed,30,75,Paid,75
+A00888,2026-06-16,C00293,P002,Couples Therapy,Completed,60,200,Paid,200
+A00889,2026-04-21,C00166,P006,Individual Therapy,Completed,60,150,Paid,150
+A00890,2026-04-04,C00179,P002,Family Therapy,Completed,60,180,Paid,180
+A00891,2026-03-20,C00087,P003,Consultation,Completed,30,75,Paid,75
+A00892,2026-03-01,C00103,P006,Family Therapy,Completed,60,180,Paid,180
+A00893,2026-01-22,C00058,P006,Individual Therapy,Completed,60,150,Paid,150
+A00894,2026-02-07,C00148,P001,Family Therapy,Completed,60,180,Paid,180
+A00895,2026-04-26,C00242,P001,Family Therapy,Completed,60,180,Paid,180
+A00896,2026-02-22,C00280,P005,Family Therapy,Completed,60,180,Paid,180
+A00897,2026-02-06,C00010,P004,Individual Therapy,Completed,60,150,Paid,150
+A00898,2026-02-21,C00139,P001,Consultation,Completed,30,75,Paid,75
+A00899,2026-04-10,C00139,P006,Family Therapy,canceled,60,180,Paid,0
+A00900,2026-06-16,C00198,P002,Consultation,Completed,30,75,Paid,75
+A00901,2026-03-22,C00249,P005,Individual Therapy,Completed,60,150,Paid,150
+A00902,2026-04-28,C00288,P006,Individual Therapy,Completed,60,150,Unpaid,0
+A00903,2026-03-20,C00171,P004,Consultation,Completed,30,75,Paid,75
+A00904,2026-06-25,C00181,P003,Family Therapy,Completed,60,180,Partial,90.11
+A00905,2026-01-16,C00132,P004,Individual Therapy,No-Show,60,150,Unpaid,0
+A00906,2026-02-27,C00078,P003,Consultation,Completed,30,75,Paid,75
+A00907,2026-04-08,C00267,P006,Couples Therapy,Completed,60,200,Paid,200
+A00908,2026-04-20,C00160,P005,Family Therapy,Completed,60,180,Paid,180
+A00909,2026-06-17,C00071,P005,Couples Therapy,canceled,60,200,Paid,0
+A00910,2026-06-30,C00269,P002,Consultation,No-Show,30,75,Partial,0
+A00911,2026-05-25,C00081,P003,Individual Therapy,Completed,60,150,Unpaid,0
+A00912,2026-01-31,C00095,P003,Couples Therapy,Completed,60,200,Paid,200
+A00913,2026-04-16,C00211,P003,Consultation,Completed,30,75,Paid,75
+A00914,2026-06-13,C00141,P002,Couples Therapy,Completed,60,200,Paid,200
+A00915,2026-06-06,C00137,P005,Couples Therapy,Completed,60,200,Paid,200
+A00916,2026-01-07,C00184,P001,Consultation,Completed,30,75,Paid,75
+A00917,2026-05-01,C00192,P002,Consultation,Completed,30,75,Paid,75
+A00918,2026-02-19,C00116,P001,Consultation,Completed,30,75,Paid,75
+A00919,2026-03-11,C00212,P002,Couples Therapy,Completed,60,200,Paid,200
+A00920,2026-04-23,C00251,P006,Family Therapy,canceled,60,180,Unpaid,0
+A00921,2026-04-20,C00208,P001,Consultation,Completed,30,75,Paid,75
+A00922,2026-05-27,C00275,P005,Individual Therapy,Completed,60,150,Paid,150
+A00923,2026-01-11,C00126,P005,Consultation,No-Show,30,75,Paid,0
+A00924,2026-04-10,C00265,P006,Individual Therapy,Completed,60,150,Paid,150
+A00925,2026-03-19,C00147,P004,Couples Therapy,Completed,60,200,Paid,200
+A00926,2026-01-14,C00265,P002,Consultation,canceled,30,75,Paid,0
+A00927,2026-05-09,C00058,P002,Couples Therapy,Completed,60,200,Paid,200
+A00928,2026-01-07,C00092,P004,Couples Therapy,canceled,60,200,Paid,0
+A00929,2026-03-24,C00084,P006,Individual Therapy,Completed,60,150,Paid,150
+A00930,2026-06-12,C00186,P001,Consultation,Completed,30,75,Partial,41.7
+A00931,2026-02-10,C00194,P005,Consultation,Completed,30,75,Paid,75
+A00932,2026-03-27,C00290,P006,Couples Therapy,Completed,60,200,Paid,200
+A00933,2026-01-14,C00215,P003,Family Therapy,Completed,60,180,Partial,70.99
+A00934,2026-02-16,C00061,P002,Couples Therapy,Completed,60,200,Paid,200
+A00935,2026-01-04,C00235,P004,Consultation,Completed,30,75,Paid,75
+A00936,2026-05-07,C00122,P002,Consultation,Completed,30,75,Paid,75
+A00937,2026-06-03,C00004,P002,Family Therapy,Completed,60,180,Paid,180
+A00938,2026-02-23,C00026,P002,Couples Therapy,Completed,60,200,Paid,200
+A00939,2026-02-07,C00017,P006,Family Therapy,Completed,60,180,Paid,180
+A00940,2026-01-28,C00214,P002,Couples Therapy,Completed,60,200,Paid,200
+A00941,2026-06-27,C00294,P005,Couples Therapy,No-Show,60,200,Paid,0
+A00942,2026-04-03,C00019,P001,Family Therapy,Completed,60,180,Unpaid,0
+A00943,2026-01-18,C00219,P005,Individual Therapy,Completed,60,150,Paid,150
+A00944,2026-06-27,C00141,P003,Consultation,Completed,30,75,Paid,75
+A00945,2026-06-06,C00030,P001,Individual Therapy,Completed,60,150,Paid,150
+A00946,2026-06-30,C00148,P004,Family Therapy,Completed,60,180,Paid,180
+A00947,2026-06-09,C00182,P002,Consultation,Completed,30,75,Paid,75
+A00948,2026-05-07,C00093,P005,Couples Therapy,Completed,60,200,Partial,50.16
+A00949,2026-01-07,C00239,P006,Individual Therapy,Completed,60,150,Paid,150
+A00950,2026-06-07,C00213,P004,Individual Therapy,Completed,60,150,Paid,150
+A00951,2026-06-13,C00109,P001,Couples Therapy,Completed,60,200,Paid,200
+A00952,2026-01-18,C00158,P003,Family Therapy,Completed,60,180,Paid,180
+A00953,2026-03-27,C00175,P004,Individual Therapy,canceled,60,150,Paid,0
+A00954,2026-03-28,C00246,P004,Individual Therapy,Completed,60,150,Paid,150
+A00955,2026-06-10,C00236,P005,Family Therapy,Completed,60,180,Paid,180
+A00956,2026-01-15,C00267,P003,Family Therapy,Completed,60,180,Paid,180
+A00957,2026-05-28,C00170,P003,Individual Therapy,No-Show,60,150,Paid,0
+A00958,2026-01-08,C00174,P004,Couples Therapy,Completed,60,200,Paid,200
+A00959,2026-06-02,C00060,P003,Family Therapy,Completed,60,180,Paid,180
+A00960,2026-01-23,C00255,P002,Family Therapy,Completed,60,180,Partial,64.45
+A00961,2026-03-19,C00090,P001,Family Therapy,Completed,60,180,Paid,180
+A00962,2026-01-24,C00228,P005,Individual Therapy,Completed,60,150,Unpaid,0
+A00963,2026-02-09,C00098,P003,Consultation,Completed,30,75,Paid,75
+A00964,2026-03-25,C00074,P001,Couples Therapy,Completed,60,200,Paid,200
+A00965,2026-04-10,C00268,P001,Individual Therapy,Completed,60,150,Paid,150
+A00966,2026-06-02,C00045,P003,Consultation,canceled,30,75,Paid,0
+A00967,2026-06-18,C00160,P001,Family Therapy,Completed,60,180,Paid,180
+A00968,2026-02-21,C00099,P003,Family Therapy,Completed,60,180,Paid,180
+A00969,2026-06-21,C00061,P003,Couples Therapy,Completed,60,200,Paid,200
+A00970,2026-06-09,C00287,P005,Individual Therapy,Completed,60,150,Paid,150
+A00971,2026-03-23,C00139,P002,Family Therapy,Completed,60,180,Paid,180
+A00972,2026-03-21,C00174,P005,Consultation,Completed,30,75,Paid,75
+A00973,2026-06-22,C00026,P001,Consultation,Completed,30,75,Paid,75
+A00974,2026-02-15,C00229,P005,Family Therapy,Completed,60,180,Paid,180
+A00975,2026-06-21,C00274,P001,Consultation,Completed,30,75,Paid,75
+A00976,2026-06-28,C00240,P001,Consultation,Completed,30,75,Paid,75
+A00977,2026-04-30,C00241,P002,Couples Therapy,Completed,60,200,Unpaid,0
+A00978,2026-03-08,C00187,P004,Couples Therapy,Completed,60,200,Paid,200
+A00979,2026-03-25,C00233,P004,Individual Therapy,Completed,60,150,Paid,150
+A00980,2026-05-03,C00237,P002,Family Therapy,Completed,60,180,Paid,180
+A00981,2026-02-02,C00261,P001,Consultation,Completed,30,75,Paid,75
+A00982,2026-03-25,C00285,P006,Individual Therapy,Completed,60,150,Paid,150
+A00983,2026-04-13,C00212,P002,Couples Therapy,Completed,60,200,Partial,88.38
+A00984,2026-03-29,C00107,P006,Consultation,Completed,30,75,Paid,75
+A00985,2026-03-29,C00279,P006,Couples Therapy,Completed,60,200,Paid,200
+A00986,2026-05-27,C00250,P001,Consultation,Completed,30,75,Paid,75
+A00987,2026-04-24,C00091,P003,Consultation,Completed,30,75,Paid,75
+A00988,2026-06-02,C00195,P003,Consultation,Completed,30,75,Paid,75
+A00989,2026-02-25,C00072,P005,Individual Therapy,Completed,60,150,Paid,150
+A00990,2026-04-26,C00273,P003,Consultation,Completed,30,75,Paid,75
+A00991,2026-02-22,C00163,P003,Family Therapy,canceled,60,180,Unpaid,0
+A00992,2026-03-30,C00046,P005,Individual Therapy,Completed,60,150,Paid,150
+A00993,2026-02-02,C00151,P001,Family Therapy,canceled,60,180,Partial,0
+A00994,2026-05-24,C00184,P001,Family Therapy,canceled,60,180,Paid,0
+A00995,2026-06-29,C00202,P006,Family Therapy,Completed,60,180,Paid,180
+A00996,2026-04-22,C00280,P002,Couples Therapy,Completed,60,200,Paid,200
+A00997,2026-04-09,C00185,P004,Couples Therapy,Completed,60,200,Unpaid,0
+A00998,2026-02-02,C00069,P001,Individual Therapy,Completed,60,150,Paid,150
+A00999,2026-05-05,C00224,P002,Individual Therapy,Completed,60,150,Paid,150
+A01000,2026-04-27,C00218,P005,Couples Therapy,Completed,60,200,Paid,200
+A01001,2026-04-26,C00197,P003,Couples Therapy,Completed,60,200,Paid,200
+A01002,2026-05-28,C00256,P006,Couples Therapy,Completed,60,200,Paid,200
+A01003,2026-05-20,C00296,P003,Individual Therapy,No-Show,60,150,Paid,0
+A01004,2026-06-30,C00189,P001,Consultation,No-Show,30,75,Paid,0
+A01005,2026-05-15,C00144,P004,Individual Therapy,Completed,60,150,Paid,150
+A01006,2026-03-04,C00242,P006,Individual Therapy,Completed,60,150,Paid,150
+A01007,2026-05-29,C00160,P005,Individual Therapy,canceled,60,150,Paid,0
+A01008,2026-01-03,C00241,P004,Consultation,Completed,30,75,Paid,75
+A01009,2026-04-01,C00151,P003,Couples Therapy,Completed,60,200,Unpaid,0
+A01010,2026-03-19,C00289,P003,Individual Therapy,Completed,60,150,Paid,150
+A01011,2026-05-27,C00027,P006,Family Therapy,Completed,60,180,Paid,180
+A01012,2026-03-15,C00249,P001,Couples Therapy,Completed,60,200,Unpaid,0
+A01013,2026-03-13,C00130,P002,Family Therapy,Completed,60,180,Paid,180
+A01014,2026-01-29,C00090,P005,Couples Therapy,Completed,60,200,Paid,200
+A01015,2026-02-14,C00134,P006,Couples Therapy,Completed,60,200,Paid,200
+A01016,2026-01-09,C00176,P001,Couples Therapy,Completed,60,200,Paid,200
+A01017,2026-05-07,C00212,P004,Couples Therapy,Completed,60,200,Paid,200
+A01018,2026-02-12,C00108,P005,Family Therapy,Completed,60,180,Paid,180
+A01019,2026-01-30,C00027,P002,Consultation,Completed,30,75,Paid,75
+A01020,2026-05-17,C00120,P004,Consultation,Completed,30,75,Paid,75
+A01021,2026-04-22,C00007,P003,Consultation,Completed,30,75,Paid,75
+A01022,2026-05-16,C00022,P001,Family Therapy,No-Show,60,180,Paid,0
+A01023,2026-06-16,C00140,P003,Family Therapy,Completed,60,180,Paid,180
+A01024,2026-06-17,C00300,P004,Consultation,Completed,30,75,Paid,75
+A01025,2026-06-22,C00100,P005,Family Therapy,Completed,60,180,Partial,73.19
+A01026,2026-01-03,C00005,P001,Individual Therapy,Completed,60,150,Paid,150
+A01027,2026-06-25,C00229,P003,Couples Therapy,Completed,60,200,Paid,200
+A01028,2026-01-09,C00013,P005,Individual Therapy,Completed,60,150,Paid,150
+A01029,2026-02-25,C00063,P006,Individual Therapy,Completed,60,150,Paid,150
+A01030,2026-04-07,C00290,P002,Individual Therapy,Completed,60,150,Paid,150
+A01031,2026-04-30,C00039,P006,Consultation,canceled,30,75,Paid,0
+A01032,2026-04-20,C00166,P003,Couples Therapy,Completed,60,200,Paid,200
+A01033,2026-01-16,C00196,P004,Family Therapy,No-Show,60,180,Paid,0
+A01034,2026-03-09,C00092,P004,Individual Therapy,Completed,60,150,Unpaid,0
+A01035,2026-06-06,C00202,P002,Consultation,Completed,30,75,Paid,75
+A01036,2026-04-21,C00112,P005,Individual Therapy,canceled,60,150,Paid,0
+A01037,2026-01-27,C00018,P001,Individual Therapy,Completed,60,150,Paid,150
+A01038,2026-04-25,C00010,P004,Couples Therapy,Completed,60,200,Paid,200
+A01039,2026-01-10,C00200,P003,Couples Therapy,Completed,60,200,Unpaid,0
+A01040,2026-05-28,C00002,P005,Consultation,Completed,30,75,Paid,75
+A01041,2026-01-18,C00277,P002,Individual Therapy,Completed,60,150,Paid,150
+A01042,2026-05-04,C00063,P005,Family Therapy,Completed,60,180,Paid,180
+A01043,2026-01-15,C00047,P003,Family Therapy,Completed,60,180,Paid,180
+A01044,2026-03-16,C00104,P002,Individual Therapy,No-Show,60,150,Paid,0
+A01045,2026-03-18,C00200,P001,Family Therapy,Completed,60,180,Unpaid,0
+A01046,2026-04-23,C00098,P002,Individual Therapy,Completed,60,150,Paid,150
+A01047,2026-06-01,C00123,P004,Consultation,Completed,30,75,Paid,75
+A01048,2026-03-20,C00256,P005,Consultation,No-Show,30,75,Paid,0
+A01049,2026-03-28,C00029,P003,Individual Therapy,Completed,60,150,Paid,150
+A01050,2026-06-17,C00268,P004,Couples Therapy,Completed,60,200,Paid,200
+A01051,2026-01-19,C00019,P006,Couples Therapy,Completed,60,200,Paid,200
+A01052,2026-06-08,C00024,P002,Couples Therapy,Completed,60,200,Paid,200
+A01053,2026-03-20,C00050,P004,Couples Therapy,canceled,60,200,Paid,0
+A01054,2026-01-28,C00059,P004,Couples Therapy,Completed,60,200,Paid,200
+A01055,2026-03-28,C00206,P003,Individual Therapy,No-Show,60,150,Paid,0
+A01056,2026-02-05,C00165,P002,Individual Therapy,Completed,60,150,Paid,150
+A01057,2026-01-31,C00141,P002,Consultation,Completed,30,75,Paid,75
+A01058,2026-02-12,C00225,P002,Individual Therapy,Completed,60,150,Paid,150
+A01059,2026-06-11,C00193,P002,Individual Therapy,canceled,60,150,Paid,0
+A01060,2026-01-02,C00092,P001,Family Therapy,Completed,60,180,Paid,180
+A01061,2026-05-02,C00065,P002,Couples Therapy,Completed,60,200,Paid,200
+A01062,2026-04-16,C00123,P002,Individual Therapy,Completed,60,150,Paid,150
+A01063,2026-06-06,C00046,P006,Family Therapy,Completed,60,180,Paid,180
+A01064,2026-03-02,C00099,P001,Individual Therapy,Completed,60,150,Unpaid,0
+A01065,2026-05-19,C00260,P002,Consultation,Completed,30,75,Paid,75
+A01066,2026-03-12,C00028,P002,Individual Therapy,Completed,60,150,Paid,150
+A01067,2026-05-02,C00255,P002,Couples Therapy,Completed,60,200,Paid,200
+A01068,2026-06-15,C00187,P003,Couples Therapy,Completed,60,200,Paid,200
+A01069,2026-04-27,C00023,P001,Individual Therapy,canceled,60,150,Paid,0
+A01070,2026-01-08,C00249,P005,Individual Therapy,Completed,60,150,Paid,150
+A01071,2026-04-24,C00297,P003,Consultation,Completed,30,75,Paid,75
+A01072,2026-03-25,C00118,P001,Family Therapy,Completed,60,180,Paid,180
+A01073,2026-04-16,C00103,P004,Couples Therapy,Completed,60,200,Paid,200
+A01074,2026-01-14,C00224,P002,Couples Therapy,canceled,60,200,Paid,0
+A01075,2026-04-10,C00192,P002,Consultation,Completed,30,75,Paid,75
+A01076,2026-03-11,C00104,P003,Couples Therapy,Completed,60,200,Paid,200
+A01077,2026-03-13,C00070,P001,Consultation,Completed,30,75,Paid,75
+A01078,2026-03-29,C00113,P003,Couples Therapy,Completed,60,200,Paid,200
+A01079,2026-06-06,C00088,P005,Couples Therapy,Completed,60,200,Unpaid,0
+A01080,2026-05-06,C00111,P005,Consultation,canceled,30,75,Paid,0
+A01081,2026-04-20,C00127,P002,Family Therapy,Completed,60,180,Paid,180
+A01082,2026-06-01,C00077,P005,Individual Therapy,Completed,60,150,Paid,150
+A01083,2026-05-01,C00259,P001,Consultation,Completed,30,75,Paid,75
+A01084,2026-06-28,C00051,P004,Consultation,Completed,30,75,Paid,75
+A01085,2026-01-04,C00209,P002,Couples Therapy,Completed,60,200,Paid,200
+A01086,2026-01-24,C00009,P004,Family Therapy,Completed,60,180,Paid,180
+A01087,2026-05-27,C00299,P001,Consultation,Completed,30,75,Paid,75
+A01088,2026-06-30,C00208,P002,Family Therapy,Completed,60,180,Paid,180
+A01089,2026-01-01,C00037,P004,Family Therapy,Completed,60,180,Paid,180
+A01090,2026-03-11,C00278,P005,Couples Therapy,Completed,60,200,Paid,200
+A01091,2026-03-27,C00029,P005,Family Therapy,canceled,60,180,Paid,0
+A01092,2026-04-04,C00239,P005,Individual Therapy,Completed,60,150,Paid,150
+A01093,2026-05-24,C00035,P005,Couples Therapy,Completed,60,200,Paid,200
+A01094,2026-05-19,C00059,P006,Consultation,Completed,30,75,Paid,75
+A01095,2026-06-29,C00108,P006,Couples Therapy,Completed,60,200,Unpaid,0
+A01096,2026-05-09,C00217,P003,Individual Therapy,Completed,60,150,Paid,150
+A01097,2026-05-05,C00257,P005,Individual Therapy,Completed,60,150,Paid,150
+A01098,2026-05-17,C00150,P004,Family Therapy,Completed,60,180,Unpaid,0
+A01099,2026-01-17,C00097,P004,Individual Therapy,Completed,60,150,Unpaid,0
+A01100,2026-03-15,C00040,P001,Couples Therapy,Completed,60,200,Paid,200
+A01101,2026-05-08,C00078,P002,Individual Therapy,Completed,60,150,Partial,78.11
+A01102,2026-02-03,C00243,P003,Consultation,Completed,30,75,Paid,75
+A01103,2026-03-16,C00097,P001,Individual Therapy,canceled,60,150,Paid,0
+A01104,2026-05-14,C00172,P004,Family Therapy,Completed,60,180,Paid,180
+A01105,2026-05-05,C00272,P005,Consultation,Completed,30,75,Paid,75
+A01106,2026-03-20,C00088,P003,Couples Therapy,Completed,60,200,Partial,126.97
+A01107,2026-01-13,C00076,P003,Family Therapy,Completed,60,180,Paid,180
+A01108,2026-02-11,C00275,P003,Couples Therapy,No-Show,60,200,Paid,0
+A01109,2026-06-27,C00079,P002,Couples Therapy,Completed,60,200,Partial,107.45
+A01110,2026-04-23,C00134,P003,Couples Therapy,Completed,60,200,Paid,200
+A01111,2026-06-20,C00163,P003,Couples Therapy,Completed,60,200,Paid,200
+A01112,2026-02-11,C00274,P003,Individual Therapy,canceled,60,150,Paid,0
+A01113,2026-05-08,C00075,P004,Family Therapy,Completed,60,180,Partial,94.15
+A01114,2026-05-10,C00170,P006,Family Therapy,Completed,60,180,Paid,180
+A01115,2026-05-27,C00076,P005,Consultation,Completed,30,75,Paid,75
+A01116,2026-05-03,C00021,P002,Individual Therapy,Completed,60,150,Paid,150
+A01117,2026-02-26,C00229,P003,Individual Therapy,Completed,60,150,Paid,150
+A01118,2026-02-19,C00299,P005,Couples Therapy,Completed,60,200,Paid,200
+A01119,2026-02-20,C00012,P001,Consultation,Completed,30,75,Partial,55.34
+A01120,2026-04-11,C00100,P004,Family Therapy,Completed,60,180,Paid,180
+A01121,2026-01-15,C00185,P004,Couples Therapy,Completed,60,200,Paid,200
+A01122,2026-04-09,C00191,P001,Family Therapy,Completed,60,180,Paid,180
+A01123,2026-04-25,C00288,P001,Couples Therapy,Completed,60,200,Paid,200
+A01124,2026-04-17,C00227,P003,Couples Therapy,Completed,60,200,Partial,92.38
+A01125,2026-04-17,C00072,P005,Individual Therapy,Completed,60,150,Paid,150
+A01126,2026-05-15,C00172,P001,Consultation,Completed,30,75,Paid,75
+A01127,2026-03-11,C00213,P002,Consultation,Completed,30,75,Paid,75
+A01128,2026-02-05,C00103,P002,Consultation,Completed,30,75,Paid,75
+A01129,2026-03-19,C00300,P003,Consultation,Completed,30,75,Paid,75
+A01130,2026-01-07,C00002,P002,Family Therapy,Completed,60,180,Paid,180
+A01131,2026-06-12,C00242,P001,Family Therapy,Completed,60,180,Paid,180
+A01132,2026-06-26,C00126,P001,Individual Therapy,Completed,60,150,Paid,150
+A01133,2026-01-18,C00186,P005,Consultation,Completed,30,75,Unpaid,0
+A01134,2026-06-10,C00244,P006,Individual Therapy,Completed,60,150,Paid,150
+A01135,2026-01-05,C00133,P002,Individual Therapy,Completed,60,150,Paid,150
+A01136,2026-06-27,C00070,P003,Couples Therapy,Completed,60,200,Paid,200
+A01137,2026-06-12,C00183,P001,Family Therapy,Completed,60,180,Paid,180
+A01138,2026-01-20,C00264,P002,Couples Therapy,Completed,60,200,Paid,200
+A01139,2026-02-12,C00279,P003,Family Therapy,canceled,60,180,Paid,0
+A01140,2026-03-19,C00139,P006,Family Therapy,Completed,60,180,Paid,180
+A01141,2026-02-06,C00007,P002,Family Therapy,Completed,60,180,Paid,180
+A01142,2026-03-29,C00084,P001,Couples Therapy,Completed,60,200,Paid,200
+A01143,2026-02-18,C00287,P005,Individual Therapy,Completed,60,150,Unpaid,0
+A01144,2026-01-30,C00068,P001,Consultation,Completed,30,75,Paid,75
+A01145,2026-02-05,C00227,P005,Family Therapy,Completed,60,180,Paid,180
+A01146,2026-01-31,C00114,P002,Couples Therapy,Completed,60,200,Paid,200
+A01147,2026-02-23,C00067,P001,Consultation,Completed,30,75,Paid,75
+A01148,2026-01-20,C00010,P004,Consultation,Completed,30,75,Paid,75
+A01149,2026-06-18,C00263,P005,Individual Therapy,Completed,60,150,Unpaid,0
+A01150,2026-01-12,C00034,P003,Individual Therapy,Completed,60,150,Paid,150
+A01151,2026-06-04,C00106,P005,Couples Therapy,Completed,60,200,Paid,200
+A01152,2026-01-24,C00075,P006,Family Therapy,No-Show,60,180,Paid,0
+A01153,2026-02-11,C00257,P006,Couples Therapy,Completed,60,200,Paid,200
+A01154,2026-05-29,C00008,P005,Couples Therapy,Completed,60,200,Partial,67.18
+A01155,2026-05-18,C00003,P006,Individual Therapy,canceled,60,150,Unpaid,0
+A01156,2026-05-02,C00188,P006,Couples Therapy,Completed,60,200,Partial,68.08
+A01157,2026-04-01,C00195,P004,Couples Therapy,Completed,60,200,Paid,200
+A01158,2026-03-22,C00064,P004,Individual Therapy,Completed,60,150,Paid,150
+A01159,2026-04-03,C00148,P005,Individual Therapy,Completed,60,150,Paid,150
+A01160,2026-04-09,C00146,P004,Family Therapy,Completed,60,180,Paid,180
+A01161,2026-02-27,C00284,P004,Family Therapy,No-Show,60,180,Paid,0
+A01162,2026-01-18,C00244,P006,Family Therapy,Completed,60,180,Partial,89.25
+A01163,2026-01-27,C00203,P004,Individual Therapy,Completed,60,150,Paid,150
+A01164,2026-06-27,C00053,P006,Couples Therapy,Completed,60,200,Partial,83.86
+A01165,2026-06-02,C00207,P001,Couples Therapy,canceled,60,200,Paid,0
+A01166,2026-03-13,C00298,P005,Family Therapy,Completed,60,180,Paid,180
+A01167,2026-04-13,C00183,P004,Consultation,No-Show,30,75,Paid,0
+A01168,2026-02-07,C00233,P001,Individual Therapy,Completed,60,150,Paid,150
+A01169,2026-06-10,C00069,P001,Individual Therapy,Completed,60,150,Paid,150
+A01170,2026-05-08,C00014,P002,Consultation,Completed,30,75,Paid,75
+A01171,2026-03-19,C00050,P001,Consultation,Completed,30,75,Paid,75
+A01172,2026-06-19,C00255,P004,Family Therapy,Completed,60,180,Paid,180
+A01173,2026-05-19,C00280,P001,Individual Therapy,No-Show,60,150,Unpaid,0
+A01174,2026-01-31,C00197,P004,Family Therapy,canceled,60,180,Paid,0
+A01175,2026-01-10,C00017,P002,Family Therapy,canceled,60,180,Paid,0
+A01176,2026-04-21,C00069,P003,Consultation,Completed,30,75,Paid,75
+A01177,2026-06-22,C00252,P006,Consultation,Completed,30,75,Unpaid,0
+A01178,2026-05-10,C00029,P004,Family Therapy,Completed,60,180,Partial,100.52
+A01179,2026-04-01,C00146,P003,Individual Therapy,Completed,60,150,Paid,150
+A01180,2026-04-04,C00179,P006,Individual Therapy,Completed,60,150,Paid,150
+A01181,2026-04-08,C00050,P004,Family Therapy,No-Show,60,180,Paid,0
+A01182,2026-01-15,C00126,P002,Couples Therapy,Completed,60,200,Paid,200
+A01183,2026-06-26,C00034,P003,Individual Therapy,Completed,60,150,Paid,150
+A01184,2026-03-25,C00020,P004,Consultation,Completed,30,75,Unpaid,0
+A01185,2026-03-10,C00011,P006,Consultation,Completed,30,75,Partial,32.92
+A01186,2026-04-10,C00166,P005,Individual Therapy,Completed,60,150,Paid,150
+A01187,2026-06-22,C00106,P003,Consultation,Completed,30,75,Paid,75
+A01188,2026-03-28,C00086,P005,Family Therapy,Completed,60,180,Paid,180
+A01189,2026-05-08,C00039,P005,Couples Therapy,Completed,60,200,Paid,200
+A01190,2026-05-27,C00206,P002,Individual Therapy,Completed,60,150,Paid,150
+A01191,2026-06-01,C00173,P003,Individual Therapy,Completed,60,150,Paid,150
+A01192,2026-04-20,C00108,P003,Individual Therapy,Completed,60,150,Paid,150
+A01193,2026-03-18,C00222,P006,Family Therapy,Completed,60,180,Paid,180
+A01194,2026-06-09,C00264,P004,Couples Therapy,canceled,60,200,Paid,0
+A01195,2026-05-13,C00096,P005,Consultation,Completed,30,75,Partial,46.58
+A01196,2026-04-30,C00138,P006,Consultation,canceled,30,75,Paid,0
+A01197,2026-01-16,C00268,P002,Family Therapy,Completed,60,180,Paid,180
+A01198,2026-06-25,C00154,P004,Consultation,Completed,30,75,Paid,75
+A01199,2026-01-17,C00105,P004,Family Therapy,canceled,60,180,Paid,0
+A01200,2026-03-07,C00121,P004,Couples Therapy,Completed,60,200,Paid,200
+A01201,2026-03-04,C00159,P004,Consultation,Completed,30,75,Paid,75
+A01202,2026-06-15,C00019,P002,Couples Therapy,Completed,60,200,Paid,200
+A01203,2026-03-13,C00282,P002,Individual Therapy,No-Show,60,150,Paid,0
+A01204,2026-01-06,C00029,P001,Family Therapy,Completed,60,180,Unpaid,0
+A01205,2026-04-15,C00187,P006,Individual Therapy,Completed,60,150,Paid,150
+A01206,2026-02-05,C00121,P001,Individual Therapy,Completed,60,150,Paid,150
+A01207,2026-05-15,C00129,P004,Individual Therapy,Completed,60,150,Paid,150
+A01208,2026-03-22,C00169,P005,Consultation,Completed,30,75,Paid,75
+A01209,2026-04-19,C00112,P002,Individual Therapy,Completed,60,150,Partial,70.46
+A01210,2026-03-07,C00029,P004,Family Therapy,Completed,60,180,Paid,180
+A01211,2026-05-20,C00217,P004,Couples Therapy,No-Show,60,200,Unpaid,0
+A01212,2026-02-07,C00186,P004,Family Therapy,canceled,60,180,Paid,0
+A01213,2026-06-05,C00018,P006,Individual Therapy,Completed,60,150,Paid,150
+A01214,2026-03-03,C00130,P005,Consultation,Completed,30,75,Partial,32.36
+A01215,2026-06-25,C00063,P005,Couples Therapy,canceled,60,200,Paid,0
+A01216,2026-04-11,C00131,P003,Individual Therapy,canceled,60,150,Paid,0
+A01217,2026-03-18,C00108,P002,Consultation,Completed,30,75,Unpaid,0
+A01218,2026-06-14,C00209,P001,Family Therapy,canceled,60,180,Paid,0
+A01219,2026-05-06,C00242,P006,Consultation,canceled,30,75,Paid,0
+A01220,2026-04-19,C00052,P002,Family Therapy,Completed,60,180,Paid,180
+A01221,2026-06-04,C00281,P006,Family Therapy,Completed,60,180,Paid,180
+A01222,2026-01-14,C00095,P006,Consultation,Completed,30,75,Paid,75
+A01223,2026-04-13,C00103,P006,Family Therapy,Completed,60,180,Paid,180
+A01224,2026-02-10,C00128,P005,Couples Therapy,canceled,60,200,Paid,0
+A01225,2026-03-23,C00232,P004,Couples Therapy,Completed,60,200,Paid,200
+A01226,2026-03-25,C00145,P002,Individual Therapy,Completed,60,150,Paid,150
+A01227,2026-04-07,C00293,P002,Individual Therapy,No-Show,60,150,Unpaid,0
+A01228,2026-06-15,C00118,P001,Consultation,Completed,30,75,Paid,75
+A01229,2026-02-13,C00026,P004,Consultation,Completed,30,75,Paid,75
+A01230,2026-04-05,C00088,P005,Individual Therapy,Completed,60,150,Paid,150
+A01231,2026-04-27,C00254,P001,Couples Therapy,Completed,60,200,Paid,200
+A01232,2026-03-10,C00148,P006,Consultation,Completed,30,75,Paid,75
+A01233,2026-02-22,C00111,P003,Couples Therapy,Completed,60,200,Paid,200
+A01234,2026-02-07,C00015,P003,Family Therapy,Completed,60,180,Paid,180
+A01235,2026-03-05,C00190,P005,Consultation,Completed,30,75,Paid,75
+A01236,2026-03-24,C00204,P006,Couples Therapy,Completed,60,200,Paid,200
+A01237,2026-06-02,C00132,P001,Individual Therapy,Completed,60,150,Paid,150
+A01238,2026-03-02,C00242,P003,Individual Therapy,Completed,60,150,Paid,150
+A01239,2026-04-08,C00155,P004,Family Therapy,Completed,60,180,Unpaid,0
+A01240,2026-01-11,C00298,P002,Family Therapy,Completed,60,180,Paid,180
+A01241,2026-03-28,C00240,P002,Individual Therapy,Completed,60,150,Paid,150
+A01242,2026-02-06,C00134,P001,Family Therapy,Completed,60,180,Paid,180
+A01243,2026-03-13,C00185,P004,Family Therapy,canceled,60,180,Paid,0
+A01244,2026-03-09,C00265,P003,Consultation,canceled,30,75,Paid,0
+A01245,2026-05-06,C00078,P005,Consultation,Completed,30,75,Paid,75
+A01246,2026-02-28,C00094,P001,Consultation,Completed,30,75,Paid,75
+A01247,2026-04-22,C00060,P004,Individual Therapy,Completed,60,150,Partial,79.56
+A01248,2026-04-28,C00253,P001,Couples Therapy,Completed,60,200,Paid,200
+A01249,2026-03-14,C00093,P002,Family Therapy,Completed,60,180,Paid,180
+A01250,2026-02-24,C00299,P001,Couples Therapy,Completed,60,200,Paid,200
+A01251,2026-05-08,C00049,P003,Individual Therapy,Completed,60,150,Partial,46.65
+A01252,2026-04-06,C00055,P003,Couples Therapy,Completed,60,200,Paid,200
+A01253,2026-06-18,C00246,P004,Family Therapy,Completed,60,180,Paid,180
+A01254,2026-01-12,C00232,P003,Couples Therapy,Completed,60,200,Paid,200
+A01255,2026-06-14,C00145,P003,Individual Therapy,Completed,60,150,Paid,150
+A01256,2026-06-04,C00196,P001,Consultation,Completed,30,75,Paid,75
+A01257,2026-04-13,C00046,P001,Couples Therapy,Completed,60,200,Paid,200
+A01258,2026-03-14,C00079,P001,Family Therapy,Completed,60,180,Paid,180
+A01259,2026-03-21,C00068,P003,Individual Therapy,canceled,60,150,Paid,0
+A01260,2026-05-06,C00229,P004,Consultation,Completed,30,75,Paid,75
+A01261,2026-01-24,C00217,P003,Couples Therapy,Completed,60,200,Paid,200
+A01262,2026-01-11,C00263,P003,Consultation,Completed,30,75,Paid,75
+A01263,2026-02-09,C00254,P005,Individual Therapy,Completed,60,150,Paid,150
+A01264,2026-05-03,C00154,P002,Couples Therapy,Completed,60,200,Paid,200
+A01265,2026-03-05,C00268,P004,Family Therapy,Completed,60,180,Paid,180
+A01266,2026-01-12,C00263,P001,Consultation,Completed,30,75,Paid,75
+A01267,2026-05-26,C00130,P003,Family Therapy,Completed,60,180,Paid,180
+A01268,2026-01-05,C00059,P006,Consultation,Completed,30,75,Paid,75
+A01269,2026-04-11,C00024,P001,Consultation,canceled,30,75,Paid,0
+A01270,2026-05-31,C00233,P006,Consultation,Completed,30,75,Paid,75
+A01271,2026-02-17,C00109,P002,Individual Therapy,Completed,60,150,Paid,150
+A01272,2026-06-22,C00055,P004,Individual Therapy,Completed,60,150,Paid,150
+A01273,2026-02-13,C00245,P004,Consultation,canceled,30,75,Partial,0
+A01274,2026-05-05,C00156,P005,Family Therapy,Completed,60,180,Partial,105.76
+A01275,2026-03-19,C00045,P002,Couples Therapy,Completed,60,200,Paid,200
+A01276,2026-01-05,C00097,P001,Couples Therapy,Completed,60,200,Paid,200
+A01277,2026-03-03,C00224,P006,Couples Therapy,Completed,60,200,Paid,200
+A01278,2026-02-07,C00243,P004,Individual Therapy,Completed,60,150,Unpaid,0
+A01279,2026-06-29,C00228,P004,Consultation,Completed,30,75,Paid,75
+A01280,2026-03-04,C00104,P003,Consultation,Completed,30,75,Paid,75
+A01281,2026-06-11,C00222,P004,Consultation,Completed,30,75,Paid,75
+A01282,2026-05-22,C00149,P001,Consultation,Completed,30,75,Paid,75
+A01283,2026-06-06,C00250,P002,Individual Therapy,Completed,60,150,Paid,150
+A01284,2026-03-22,C00284,P001,Family Therapy,canceled,60,180,Paid,0
+A01285,2026-05-02,C00060,P004,Family Therapy,Completed,60,180,Paid,180
+A01286,2026-02-11,C00148,P006,Couples Therapy,Completed,60,200,Paid,200
+A01287,2026-05-10,C00113,P005,Family Therapy,canceled,60,180,Unpaid,0
+A01288,2026-06-18,C00240,P002,Family Therapy,Completed,60,180,Paid,180
+A01289,2026-04-17,C00185,P004,Couples Therapy,Completed,60,200,Paid,200
+A01290,2026-01-23,C00248,P002,Couples Therapy,Completed,60,200,Paid,200
+A01291,2026-01-26,C00213,P004,Family Therapy,Completed,60,180,Paid,180
+A01292,2026-01-05,C00184,P003,Family Therapy,Completed,60,180,Paid,180
+A01293,2026-05-09,C00017,P001,Family Therapy,Completed,60,180,Paid,180
+A01294,2026-01-31,C00288,P002,Consultation,Completed,30,75,Paid,75
+A01295,2026-04-01,C00024,P005,Family Therapy,canceled,60,180,Unpaid,0
+A01296,2026-05-12,C00054,P006,Individual Therapy,canceled,60,150,Paid,0
+A01297,2026-04-28,C00057,P001,Individual Therapy,canceled,60,150,Paid,0
+A01298,2026-01-27,C00086,P006,Individual Therapy,canceled,60,150,Unpaid,0
+A01299,2026-02-10,C00150,P006,Consultation,Completed,30,75,Paid,75
+A01300,2026-01-26,C00079,P006,Family Therapy,Completed,60,180,Paid,180
+A01301,2026-02-21,C00225,P004,Individual Therapy,Completed,60,150,Paid,150
+A01302,2026-03-29,C00147,P005,Couples Therapy,Completed,60,200,Paid,200
+A01303,2026-04-17,C00185,P006,Couples Therapy,Completed,60,200,Paid,200
+A01304,2026-04-18,C00117,P002,Consultation,Completed,30,75,Paid,75
+A01305,2026-04-28,C00265,P006,Family Therapy,No-Show,60,180,Paid,0
+A01306,2026-01-03,C00265,P001,Individual Therapy,Completed,60,150,Paid,150
+A01307,2026-02-12,C00223,P001,Consultation,Completed,30,75,Paid,75
+A01308,2026-06-14,C00078,P005,Individual Therapy,No-Show,60,150,Partial,0
+A01309,2026-05-14,C00152,P004,Consultation,canceled,30,75,Paid,0
+A01310,2026-03-19,C00161,P003,Individual Therapy,canceled,60,150,Unpaid,0
+A01311,2026-06-06,C00076,P006,Consultation,Completed,30,75,Paid,75
+A01312,2026-05-20,C00227,P006,Family Therapy,canceled,60,180,Paid,0
+A01313,2026-04-14,C00102,P003,Individual Therapy,Completed,60,150,Paid,150
+A01314,2026-02-02,C00267,P005,Family Therapy,Completed,60,180,Paid,180
+A01315,2026-03-21,C00267,P003,Couples Therapy,Completed,60,200,Unpaid,0
+A01316,2026-05-19,C00133,P002,Family Therapy,Completed,60,180,Partial,54.94
+A01317,2026-01-16,C00191,P003,Family Therapy,Completed,60,180,Paid,180
+A01318,2026-02-01,C00230,P003,Individual Therapy,Completed,60,150,Partial,97.9
+A01319,2026-05-29,C00290,P006,Couples Therapy,Completed,60,200,Paid,200
+A01320,2026-05-27,C00072,P006,Consultation,Completed,30,75,Paid,75
+A01321,2026-03-25,C00265,P005,Couples Therapy,canceled,60,200,Paid,0
+A01322,2026-01-26,C00076,P006,Consultation,canceled,30,75,Paid,0
+A01323,2026-01-16,C00218,P002,Consultation,Completed,30,75,Paid,75
+A01324,2026-06-23,C00270,P004,Consultation,canceled,30,75,Paid,0
+A01325,2026-06-12,C00217,P004,Consultation,Completed,30,75,Paid,75
+A01326,2026-02-11,C00074,P005,Couples Therapy,Completed,60,200,Paid,200
+A01327,2026-06-30,C00263,P005,Individual Therapy,Completed,60,150,Paid,150
+A01328,2026-01-09,C00081,P005,Family Therapy,canceled,60,180,Paid,0
+A01329,2026-04-15,C00057,P001,Family Therapy,Completed,60,180,Paid,180
+A01330,2026-02-09,C00061,P003,Family Therapy,No-Show,60,180,Paid,0
+A01331,2026-05-05,C00015,P002,Couples Therapy,Completed,60,200,Paid,200
+A01332,2026-03-20,C00146,P002,Couples Therapy,Completed,60,200,Paid,200
+A01333,2026-02-01,C00281,P003,Individual Therapy,canceled,60,150,Paid,0
+A01334,2026-05-27,C00159,P005,Consultation,canceled,30,75,Paid,0
+A01335,2026-05-02,C00068,P002,Consultation,Completed,30,75,Paid,75
+A01336,2026-02-08,C00167,P001,Consultation,Completed,30,75,Unpaid,0
+A01337,2026-03-28,C00277,P001,Consultation,Completed,30,75,Paid,75
+A01338,2026-02-12,C00013,P005,Family Therapy,Completed,60,180,Paid,180
+A01339,2026-05-24,C00044,P002,Individual Therapy,No-Show,60,150,Paid,0
+A01340,2026-05-02,C00258,P001,Individual Therapy,Completed,60,150,Paid,150
+A01341,2026-01-05,C00141,P002,Couples Therapy,canceled,60,200,Paid,0
+A01342,2026-05-29,C00228,P001,Family Therapy,Completed,60,180,Paid,180
+A01343,2026-01-06,C00175,P004,Couples Therapy,Completed,60,200,Unpaid,0
+A01344,2026-03-23,C00196,P003,Individual Therapy,Completed,60,150,Paid,150
+A01345,2026-02-13,C00147,P002,Couples Therapy,Completed,60,200,Paid,200
+A01346,2026-03-20,C00209,P006,Couples Therapy,Completed,60,200,Partial,68.15
+A01347,2026-01-15,C00153,P004,Individual Therapy,Completed,60,150,Paid,150
+A01348,2026-03-24,C00133,P004,Individual Therapy,Completed,60,150,Paid,150
+A01349,2026-06-02,C00122,P004,Consultation,No-Show,30,75,Paid,0
+A01350,2026-03-23,C00238,P005,Consultation,Completed,30,75,Paid,75
+A01351,2026-06-12,C00120,P001,Family Therapy,Completed,60,180,Paid,180
+A01352,2026-01-26,C00127,P005,Couples Therapy,Completed,60,200,Paid,200
+A01353,2026-01-22,C00257,P002,Couples Therapy,Completed,60,200,Partial,128.2
+A01354,2026-05-18,C00217,P005,Consultation,Completed,30,75,Paid,75
+A01355,2026-06-08,C00149,P006,Couples Therapy,Completed,60,200,Unpaid,0
+A01356,2026-05-04,C00140,P005,Family Therapy,canceled,60,180,Paid,0
+A01357,2026-03-31,C00109,P005,Family Therapy,Completed,60,180,Paid,180
+A01358,2026-05-25,C00036,P003,Individual Therapy,Completed,60,150,Paid,150
+A01359,2026-02-05,C00285,P003,Consultation,Completed,30,75,Paid,75
+A01360,2026-03-23,C00176,P006,Family Therapy,No-Show,60,180,Paid,0
+A01361,2026-03-11,C00126,P006,Family Therapy,Completed,60,180,Paid,180
+A01362,2026-06-03,C00169,P001,Couples Therapy,Completed,60,200,Paid,200
+A01363,2026-05-02,C00003,P001,Couples Therapy,Completed,60,200,Unpaid,0
+A01364,2026-06-30,C00251,P004,Individual Therapy,Completed,60,150,Paid,150
+A01365,2026-01-20,C00276,P001,Consultation,Completed,30,75,Paid,75
+A01366,2026-04-07,C00184,P004,Couples Therapy,canceled,60,200,Paid,0
+A01367,2026-01-03,C00064,P004,Family Therapy,canceled,60,180,Paid,0
+A01368,2026-02-26,C00011,P003,Family Therapy,Completed,60,180,Paid,180
+A01369,2026-06-10,C00156,P006,Couples Therapy,Completed,60,200,Paid,200
+A01370,2026-04-03,C00019,P003,Consultation,canceled,30,75,Paid,0
+A01371,2026-02-23,C00004,P002,Consultation,Completed,30,75,Paid,75
+A01372,2026-05-09,C00253,P002,Couples Therapy,Completed,60,200,Paid,200
+A01373,2026-06-24,C00290,P002,Individual Therapy,Completed,60,150,Paid,150
+A01374,2026-02-02,C00133,P005,Couples Therapy,canceled,60,200,Paid,0
+A01375,2026-03-12,C00099,P006,Individual Therapy,No-Show,60,150,Paid,0
+A01376,2026-05-17,C00130,P006,Consultation,Completed,30,75,Paid,75
+A01377,2026-06-22,C00027,P003,Consultation,canceled,30,75,Paid,0
+A01378,2026-02-01,C00266,P004,Consultation,Completed,30,75,Paid,75
+A01379,2026-02-27,C00025,P003,Consultation,Completed,30,75,Paid,75
+A01380,2026-04-11,C00100,P003,Individual Therapy,canceled,60,150,Paid,0
+A01381,2026-02-27,C00217,P001,Couples Therapy,Completed,60,200,Paid,200
+A01382,2026-01-17,C00050,P001,Consultation,Completed,30,75,Paid,75
+A01383,2026-06-10,C00172,P003,Couples Therapy,Completed,60,200,Paid,200
+A01384,2026-03-29,C00028,P003,Couples Therapy,No-Show,60,200,Paid,0
+A01385,2026-06-08,C00225,P001,Consultation,Completed,30,75,Paid,75
+A01386,2026-01-16,C00018,P004,Family Therapy,canceled,60,180,Paid,0
+A01387,2026-02-02,C00032,P004,Individual Therapy,Completed,60,150,Paid,150
+A01388,2026-01-17,C00053,P006,Individual Therapy,Completed,60,150,Paid,150
+A01389,2026-04-08,C00206,P001,Consultation,Completed,30,75,Paid,75
+A01390,2026-06-18,C00006,P004,Consultation,Completed,30,75,Paid,75
+A01391,2026-06-08,C00052,P003,Individual Therapy,Completed,60,150,Paid,150
+A01392,2026-02-19,C00056,P001,Individual Therapy,Completed,60,150,Paid,150
+A01393,2026-02-19,C00294,P002,Family Therapy,Completed,60,180,Paid,180
+A01394,2026-06-08,C00228,P002,Couples Therapy,Completed,60,200,Paid,200
+A01395,2026-02-02,C00160,P005,Consultation,Completed,30,75,Paid,75
+A01396,2026-04-02,C00160,P005,Couples Therapy,Completed,60,200,Paid,200
+A01397,2026-03-29,C00150,P003,Individual Therapy,Completed,60,150,Paid,150
+A01398,2026-02-07,C00030,P002,Individual Therapy,Completed,60,150,Paid,150
+A01399,2026-02-21,C00104,P001,Family Therapy,Completed,60,180,Paid,180
+A01400,2026-06-27,C00240,P005,Family Therapy,canceled,60,180,Paid,0
+A01401,2026-03-27,C00154,P004,Family Therapy,Completed,60,180,Paid,180
+A01402,2026-01-11,C00254,P002,Individual Therapy,Completed,60,150,Paid,150
+A01403,2026-04-30,C00110,P002,Consultation,Completed,30,75,Partial,31.18
+A01404,2026-04-07,C00106,P004,Couples Therapy,canceled,60,200,Paid,0
+A01405,2026-01-03,C00038,P003,Individual Therapy,Completed,60,150,Paid,150
+A01406,2026-04-23,C00100,P006,Family Therapy,Completed,60,180,Paid,180
+A01407,2026-02-20,C00146,P002,Couples Therapy,canceled,60,200,Paid,0
+A01408,2026-03-28,C00284,P002,Couples Therapy,Completed,60,200,Paid,200
+A01409,2026-03-09,C00052,P001,Couples Therapy,Completed,60,200,Paid,200
+A01410,2026-01-29,C00174,P002,Family Therapy,Completed,60,180,Paid,180
+A01411,2026-04-06,C00088,P005,Consultation,canceled,30,75,Paid,0
+A01412,2026-02-06,C00067,P002,Couples Therapy,Completed,60,200,Paid,200
+A01413,2026-03-23,C00220,P006,Couples Therapy,canceled,60,200,Paid,0
+A01414,2026-05-31,C00097,P005,Family Therapy,Completed,60,180,Paid,180
+A01415,2026-01-14,C00144,P002,Consultation,Completed,30,75,Paid,75
+A01416,2026-05-01,C00034,P002,Consultation,Completed,30,75,Paid,75
+A01417,2026-05-11,C00192,P004,Consultation,Completed,30,75,Paid,75
+A01418,2026-05-15,C00248,P006,Consultation,Completed,30,75,Paid,75
+A01419,2026-06-13,C00299,P006,Individual Therapy,Completed,60,150,Unpaid,0
+A01420,2026-04-26,C00121,P004,Couples Therapy,Completed,60,200,Unpaid,0
+A01421,2026-05-27,C00081,P003,Family Therapy,Completed,60,180,Paid,180
+A01422,2026-01-22,C00152,P004,Family Therapy,Completed,60,180,Paid,180
+A01423,2026-05-12,C00173,P004,Consultation,Completed,30,75,Paid,75
+A01424,2026-05-08,C00163,P003,Consultation,Completed,30,75,Paid,75
+A01425,2026-03-09,C00039,P003,Individual Therapy,Completed,60,150,Paid,150
+A01426,2026-05-20,C00041,P003,Couples Therapy,Completed,60,200,Paid,200
+A01427,2026-01-10,C00280,P002,Family Therapy,Completed,60,180,Paid,180
+A01428,2026-03-19,C00141,P002,Couples Therapy,No-Show,60,200,Paid,0
+A01429,2026-05-20,C00134,P001,Family Therapy,Completed,60,180,Paid,180
+A01430,2026-04-14,C00208,P005,Individual Therapy,Completed,60,150,Paid,150
+A01431,2026-02-08,C00204,P002,Couples Therapy,Completed,60,200,Paid,200
+A01432,2026-03-01,C00265,P005,Consultation,Completed,30,75,Paid,75
+A01433,2026-01-22,C00161,P002,Consultation,Completed,30,75,Paid,75
+A01434,2026-02-23,C00225,P004,Individual Therapy,Completed,60,150,Paid,150
+A01435,2026-02-02,C00157,P006,Individual Therapy,Completed,60,150,Paid,150
+A01436,2026-04-01,C00174,P002,Consultation,Completed,30,75,Paid,75
+A01437,2026-06-26,C00276,P003,Family Therapy,Completed,60,180,Paid,180
+A01438,2026-01-09,C00072,P002,Family Therapy,Completed,60,180,Paid,180
+A01439,2026-06-05,C00294,P004,Consultation,Completed,30,75,Paid,75
+A01440,2026-05-17,C00198,P002,Consultation,Completed,30,75,Paid,75
+A01441,2026-04-26,C00156,P001,Couples Therapy,Completed,60,200,Paid,200
+A01442,2026-01-09,C00251,P001,Couples Therapy,Completed,60,200,Unpaid,0
+A01443,2026-04-09,C00146,P002,Couples Therapy,Completed,60,200,Paid,200
+A01444,2026-04-27,C00030,P003,Individual Therapy,Completed,60,150,Unpaid,0
+A01445,2026-04-16,C00201,P002,Individual Therapy,Completed,60,150,Paid,150
+A01446,2026-01-18,C00200,P002,Couples Therapy,canceled,60,200,Paid,0
+A01447,2026-06-20,C00244,P002,Family Therapy,Completed,60,180,Paid,180
+A01448,2026-06-25,C00235,P003,Couples Therapy,Completed,60,200,Paid,200
+A01449,2026-01-17,C00205,P005,Couples Therapy,Completed,60,200,Unpaid,0
+A01450,2026-05-06,C00236,P004,Individual Therapy,Completed,60,150,Paid,150
+A01451,2026-04-27,C00178,P006,Family Therapy,Completed,60,180,Paid,180
+A01452,2026-02-14,C00213,P002,Couples Therapy,canceled,60,200,Paid,0
+A01453,2026-04-28,C00197,P006,Couples Therapy,Completed,60,200,Paid,200
+A01454,2026-06-28,C00023,P002,Couples Therapy,Completed,60,200,Paid,200
+A01455,2026-03-16,C00035,P006,Couples Therapy,canceled,60,200,Paid,0
+A01456,2026-05-22,C00063,P003,Individual Therapy,Completed,60,150,Paid,150
+A01457,2026-03-25,C00210,P004,Couples Therapy,Completed,60,200,Paid,200
+A01458,2026-04-29,C00014,P001,Consultation,Completed,30,75,Paid,75
+A01459,2026-02-19,C00204,P001,Individual Therapy,Completed,60,150,Paid,150
+A01460,2026-02-04,C00168,P006,Consultation,Completed,30,75,Paid,75
+A01461,2026-05-21,C00125,P006,Consultation,Completed,30,75,Paid,75
+A01462,2026-02-11,C00088,P001,Individual Therapy,Completed,60,150,Paid,150
+A01463,2026-04-11,C00087,P001,Individual Therapy,Completed,60,150,Paid,150
+A01464,2026-04-02,C00092,P002,Individual Therapy,canceled,60,150,Paid,0
+A01465,2026-04-24,C00025,P006,Individual Therapy,Completed,60,150,Paid,150
+A01466,2026-01-14,C00003,P001,Consultation,Completed,30,75,Unpaid,0
+A01467,2026-04-06,C00123,P002,Individual Therapy,Completed,60,150,Paid,150
+A01468,2026-01-04,C00173,P002,Individual Therapy,Completed,60,150,Unpaid,0
+A01469,2026-06-20,C00086,P006,Couples Therapy,Completed,60,200,Paid,200
+A01470,2026-03-25,C00166,P005,Couples Therapy,Completed,60,200,Unpaid,0
+A01471,2026-04-12,C00220,P001,Couples Therapy,Completed,60,200,Paid,200
+A01472,2026-02-14,C00008,P004,Family Therapy,Completed,60,180,Paid,180
+A01473,2026-02-26,C00034,P006,Family Therapy,Completed,60,180,Paid,180
+A01474,2026-01-18,C00112,P004,Family Therapy,Completed,60,180,Paid,180
+A01475,2026-01-27,C00275,P005,Couples Therapy,Completed,60,200,Paid,200
+A01476,2026-03-25,C00199,P006,Couples Therapy,Completed,60,200,Paid,200
+A01477,2026-06-26,C00163,P006,Consultation,Completed,30,75,Paid,75
+A01478,2026-05-30,C00230,P004,Couples Therapy,Completed,60,200,Paid,200
+A01479,2026-01-04,C00120,P001,Individual Therapy,Completed,60,150,Paid,150
+A01480,2026-03-04,C00041,P001,Couples Therapy,Completed,60,200,Paid,200
+A01481,2026-02-08,C00193,P002,Individual Therapy,Completed,60,150,Paid,150
+A01482,2026-04-24,C00169,P002,Family Therapy,Completed,60,180,Paid,180
+A01483,2026-01-11,C00267,P004,Family Therapy,Completed,60,180,Paid,180
+A01484,2026-03-26,C00176,P002,Couples Therapy,Completed,60,200,Unpaid,0
+A01485,2026-06-20,C00128,P006,Couples Therapy,Completed,60,200,Paid,200
+A01486,2026-03-24,C00094,P004,Individual Therapy,Completed,60,150,Paid,150
+A01487,2026-02-19,C00027,P006,Couples Therapy,canceled,60,200,Paid,0
+A01488,2026-02-14,C00282,P002,Couples Therapy,Completed,60,200,Paid,200
+A01489,2026-04-30,C00160,P002,Couples Therapy,Completed,60,200,Paid,200
+A01490,2026-03-05,C00156,P003,Consultation,No-Show,30,75,Paid,0
+A01491,2026-05-04,C00041,P003,Consultation,Completed,30,75,Paid,75
+A01492,2026-04-19,C00259,P005,Consultation,Completed,30,75,Paid,75
+A01493,2026-05-04,C00011,P004,Consultation,canceled,30,75,Paid,0
+A01494,2026-03-18,C00276,P002,Couples Therapy,Completed,60,200,Paid,200
+A01495,2026-04-27,C00146,P004,Consultation,Completed,30,75,Paid,75
+A01496,2026-05-01,C00101,P002,Couples Therapy,Completed,60,200,Unpaid,0
+A01497,2026-04-06,C00252,P004,Consultation,No-Show,30,75,Partial,0
+A01498,2026-05-06,C00158,P006,Individual Therapy,Completed,60,150,Paid,150
+A01499,2026-02-01,C00198,P005,Couples Therapy,Completed,60,200,Paid,200
+A01500,2026-03-07,C00179,P005,Consultation,Completed,30,75,Paid,75
+A00101,2026-06-16,C00021,P001,Couples Therapy,Completed,60,200,Paid,200
