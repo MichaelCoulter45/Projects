@@ -55,7 +55,7 @@ def run() -> None:
     while True:
         while bot_active.is_set():
             run_count += 1
-            print(f"\n\t...Starting Run #{run_count}...")
+            print(f"\t...Starting Run #{run_count}...")
             
             phases.activate_skills(skills)
             phases.upgrade_first_weapon()
