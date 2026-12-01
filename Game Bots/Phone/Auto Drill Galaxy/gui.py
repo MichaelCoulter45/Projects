@@ -46,8 +46,7 @@ class BotApp:
         
         # One-off action buttons (Run once in their own thread)
         ttk.Button(frame, text="Prestige Now",
-                   command=lambda: self.run_once(self.do_prestige)).grid(row=3, column=0, columnspan=2, pady=2)
-        self.log.grid(row=4, column=0, columnspan=2, pady=5)
+                    command=lambda: self.run_once(self.do_prestige)).grid(row=3, column=0, columnspan=2, pady=2)
         
         self.log = tk.Text(frame, height=10, width=40, state="disabled")
         self.log.grid(row=4, column=0, columnspan=2, pady=5)
@@ -60,7 +59,7 @@ class BotApp:
         if self.thread and self.thread.is_alive():
             return
         self.stop_event.clear()
-        self.thread = self.threading.Thread(target=self.bot_loop, daemon=True)
+        self.thread = threading.Thread(target=self.bot_loop, daemon=True)
         self.thread.start()
         self.status_var.set("Running")
         self.start_btn.config(state="disabled")
@@ -104,23 +103,28 @@ class BotApp:
                     self.count_var.set(f"Prestiges: {self.prestige_count}")
                 elif msg == "__Stopped__":
                     self.status_var.set("Idle")
-                    # .......
+                    self.start_btn.config(state="normal")
+                    self.stop_btn.config(state="disabled")
+                else:
+                    self.append_log(msg)
+        except queue.Empty:
+            pass
+        self.root.after(100, self.poll_queue)
+    
+    
+    def append_log(self, text: str):
+        self.log.config(state="normal")
+        self.log.insert("end", text + "\n")
+        self.log.see("end")
+        self.log.config(state="disabled")
+    
+    
+    def on_close(self):
+        self.stop_event.set()
+        self.root.destroy()
 
 
-
-#### Buttons
-# Start/pause button
-
-
-# Num of weapons input
-
-# Num of planets before prestiging
-
-# Num of
-
-
-
-# Manual Prestige Button
-
-# Save parimeters button (like, putting in a new number for weapons and how many planets you want to automate to update the bot.) 
-
+if __name__ == "__main__":
+    root = tk.Tk()
+    BotApp(root)
+    root.mainloop()
