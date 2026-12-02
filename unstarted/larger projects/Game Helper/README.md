@@ -1,0 +1,8 @@
+- Game helper
+	- Versitile tool / app that the user can use to help automate stuff in game\
+	- template matching with in app tools to do so
+	- auto press hotkey / macro
+	- cheat engine capabilities
+	- ocr text detection
+	- auto clicker
+	- dashboard / gui

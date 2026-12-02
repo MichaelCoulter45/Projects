@@ -1,0 +1,4 @@
+- API Data Dashboard
+	- Pull weather, stocks, sports, public data
+	- Store and visualize the data
+	- generate reports

@@ -1,0 +1,2 @@
+- simple weather app. Gets today's weather
+	- later develop this into the runner's dashboard and fetch every day.
