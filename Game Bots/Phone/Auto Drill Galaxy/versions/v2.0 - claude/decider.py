@@ -10,7 +10,7 @@ import phases
 Dictionary of what conditions to do what.
 """
 actions = {
-    "prestige":phases.prestige()
+    "prestige":phases.prestige
     
 }
 

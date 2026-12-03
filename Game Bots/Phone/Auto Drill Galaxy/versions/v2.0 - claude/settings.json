@@ -1,0 +1,16 @@
+{
+  "weapon_slots": 11,
+  "skills": 6,
+  "upgrade_cycles": 2,
+  "collect_minutes": 30,
+  "phases": {
+    "activate_skills": true,
+    "upgrade_first_weapon": true,
+    "buy_weapons": true,
+    "upgrade_last_weapon": true,
+    "upgrade_all_weapons": true,
+    "prestige": true,
+    "observatory": true,
+    "check_event": false
+  }
+}
