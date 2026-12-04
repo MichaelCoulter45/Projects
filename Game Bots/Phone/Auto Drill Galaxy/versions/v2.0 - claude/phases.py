@@ -3,21 +3,7 @@
 import logic
 import time
 import pyautogui
-""" 
-phase 0: brand new prestige, upgrade basic line
-phase 1: buy weapons
-phase 2: upgrade last weapon
-phase 3: upgrade all weapons
-phase 4: check for prestige requirements
-phase 5: prestige
 
-"""
-
-
-
-
-# def __init__(self) -> None:
-#     self.phase:str = "idle"
 
 
 def set_phase(self, new_phase:str) -> None:
@@ -136,6 +122,7 @@ def prestige() -> None:
     """ prestige """
     print("Prestiging...")
     logic.tap(980,1825)
+    logic.tap(260,1665)
     logic.tap(545,480)
     logic.tap(545,1160)
     logic.tap(980,1825)
@@ -153,7 +140,7 @@ def observatory() -> None:
 
 
 def mining() -> None:
-    """ Attempts the mining minigame using template matching to find and click ores. """
+    """ Attempts the mining minigame using template matching and custom pathfinding to click ores and dig deeper. """
     
 
 

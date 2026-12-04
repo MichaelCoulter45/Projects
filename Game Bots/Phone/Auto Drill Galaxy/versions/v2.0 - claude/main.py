@@ -15,23 +15,15 @@ import gui
 import logic
 
 # Hotkeys
-hotkey_pause = '.'
+hotkey_pause = 'shift+.'
+hotkey_autoclicker = 'shift+/'
 
 
 """ 
 ----- Things to implement:
-- Collect event points
-- Collect observatory points
 - Mining Minigame
-- Quit App button/function
-- Better pause system
 - Better hotkey list
 - Ability for user to change hotkeys
-- Smarter weapon buying detection
-- Add enable/disable functionality to each phase. Check boxes for GUI
-- Smart detection with CV 
-    - Prestige at planet 6
-    - Upgrade weapons until the cost is red
 """
 #############################
 def main() -> None:

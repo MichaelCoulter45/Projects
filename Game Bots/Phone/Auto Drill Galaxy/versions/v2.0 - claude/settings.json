@@ -11,6 +11,6 @@
     "upgrade_all_weapons": true,
     "prestige": true,
     "observatory": true,
-    "check_event": false
+    "check_event": true
   }
 }
