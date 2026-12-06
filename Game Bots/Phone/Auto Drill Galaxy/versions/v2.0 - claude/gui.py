@@ -55,6 +55,11 @@ class BotApp:
         # Show print() output in the log box (and still in the terminal).
         self._original_stdout = sys.stdout
         sys.stdout = QueueWriter(self.log_queue, self._original_stdout)
+        self._save_job = None  # pending debounced settings save (see schedule_save)
+        
+        # What main.py's bot.load_settings() found. Shows which settings file was (or wasn't) read.
+        for message in bot.load_messages:
+            print(message)
         
         # --- Widgets ---
         frame = ttk.Frame(root, padding=10)
@@ -128,13 +133,28 @@ class BotApp:
         except tk.TclError:
             return  # box is empty or mid-typing; keep the last valid value
         bot.settings[key] = max(low, min(high, value))
+        self.schedule_save()
     
     
     def normalize_setting(self, key: str) -> None:
-        """ When you click away, snap the box back to the value actually being used, and save. """
+        """ When you click away, snap the box back to the value actually being used. """
         var, _, _ = self.setting_vars[key]
         var.set(bot.settings[key])
+    
+    
+    def schedule_save(self) -> None:
+        """ Saves settings shortly after the last change. Waiting half a second avoids rewriting
+        the file on every keystroke, and means changes are on disk even if the app is killed
+        from the terminal or an editor's Stop button (which skips on_close). """
+        if self._save_job is not None:
+            self.root.after_cancel(self._save_job)
+        self._save_job = self.root.after(500, self._save_now)
+    
+    
+    def _save_now(self) -> None:
+        self._save_job = None
         bot.save_settings()
+    
     
     def toggle_phase(self, key: str) -> None:
         """ Called when a phase checkbox is clicked: updates bot.settings and saves. """
@@ -240,6 +260,8 @@ class BotApp:
     
     def on_close(self):
         logic.stop_event.set()
+        if self._save_job is not None:
+            self.root.after_cancel(self._save_job)
         bot.save_settings()
         sys.stdout = self._original_stdout
         self.root.destroy()

@@ -58,21 +58,37 @@ settings = {
 _save_lock = threading.Lock()  # the GUI thread and the bot thread can both save
 
 
-def _read_settings_file() -> dict:
-    """ Returns the contents of settings.json, or {} if it's missing or unreadable. """
+def _read_settings_file() -> tuple[dict, str | None]:
+    """ Returns (contents, problem). problem is None if the file read fine,
+    "missing" if it doesn't exist, or a short error text if it couldn't be read. """
     try:
-        data = json.loads(SETTINGS_FILE.read_text(encoding="utf-8"))
+        # utf-8-sig also accepts a file saved with a BOM (some Windows editors add one)
+        data = json.loads(SETTINGS_FILE.read_text(encoding="utf-8-sig"))
     except FileNotFoundError:
-        return {}
+        return {}, "missing"
     except (OSError, json.JSONDecodeError) as e:
-        print(f"Couldn't read {SETTINGS_FILE.name} ({e}). Using defaults.")
-        return {}
-    return data if isinstance(data, dict) else {}
+        return {}, str(e)
+    if not isinstance(data, dict):
+        return {}, "the file doesn't contain a JSON object"
+    return data, None
+
+
+# What load_settings() found. The GUI prints these in its log at startup, so you can see
+# exactly which file was read (load_settings() runs before the GUI exists).
+load_messages: list[str] = []
 
 
 def load_settings() -> None:
     """ Loads saved values into `settings`. Call this once at startup, before the GUI is built. """
-    data = _read_settings_file()
+    load_messages.clear()
+    data, problem = _read_settings_file()
+    if problem == "missing":
+        load_messages.append(f"No settings file yet at {SETTINGS_FILE}. Using defaults; it's created when you change a setting.")
+        return
+    if problem:
+        load_messages.append(f"Couldn't read {SETTINGS_FILE} ({problem}). Using defaults.")
+        return
+
     for key, _, low, high in SETTING_FIELDS:
         value = data.get(key)
         if isinstance(value, int) and not isinstance(value, bool):
@@ -90,21 +106,35 @@ def load_settings() -> None:
             if isinstance(value, bool):
                 settings["phases"][key] = value
 
+    load_messages.append(f"Loaded settings from {SETTINGS_FILE}")
 
-def save_settings() -> None:
-    """ Writes `settings` to settings.json. Other keys already in the file are kept. """
+
+def save_settings() -> bool:
+    """ Writes `settings` to settings.json. Other keys already in the file are kept.
+    Returns True if it saved. Failures are printed (they show in the GUI log). """
     with _save_lock:
-        data = _read_settings_file()
+        data, problem = _read_settings_file()
+        if problem not in (None, "missing"):
+            print(f"The existing {SETTINGS_FILE.name} was unreadable ({problem}); replacing it.")
         data.update({k: v for k, v in settings.items() if k != "phases"})
         old_phases = data.get("phases") if isinstance(data.get("phases"), dict) else {}
         data["phases"] = {**old_phases, **settings["phases"]}
+        text = json.dumps(data, indent=2)
         try:
             # Write to a temp file first so a crash mid-write can't corrupt settings.json.
             tmp = SETTINGS_FILE.with_suffix(".tmp")
-            tmp.write_text(json.dumps(data, indent=2), encoding="utf-8")
-            tmp.replace(SETTINGS_FILE)
+            tmp.write_text(text, encoding="utf-8")
+            try:
+                tmp.replace(SETTINGS_FILE)
+            except OSError:
+                # OneDrive, antivirus, or an open editor can briefly lock the file the swap needs.
+                # Fall back to writing it directly.
+                SETTINGS_FILE.write_text(text, encoding="utf-8")
+                tmp.unlink(missing_ok=True)
+            return True
         except OSError as e:
-            print(f"Couldn't save {SETTINGS_FILE.name}: {e}")
+            print(f"Couldn't save {SETTINGS_FILE}: {e}")
+            return False
 
 
 def preflight() -> bool:

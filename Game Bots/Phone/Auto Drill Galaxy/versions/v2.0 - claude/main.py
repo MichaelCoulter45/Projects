@@ -17,21 +17,25 @@ import keyboard
 
 import gui
 import logic
+import bot
+
 
 # Hotkeys
 hotkey_pause = 'shift+.'
-
 
 #############################
 def main() -> None:
     """ Registers hotkeys and opens the GUI. The bot loop itself lives in bot.py. """
     keyboard.add_hotkey(hotkey_pause, logic.toggle_pause)
     
-    print(f"Hotkey to Pause: ' {hotkey_pause} '")
+    bot.load_settings()
     root = tk.Tk()
     gui.BotApp(root)
-    root.mainloop()
     
+    print()
+    print(f"Ready!")
+    print(f"Keyboard hotkey to Pause: shift + period ")
+    root.mainloop()
 
 
 if __name__ == "__main__":

@@ -4,7 +4,7 @@ A Python bot that automates the repeating prestige loop in the mobile game **Aut
 
 Each cycle the bot activates skills, upgrades weapons, buys new weapon slots, upgrades everything again, and prestiges, then starts over. Observatory and event point collection can run on a timer between cycles.
 
-> The tap coordinates in `phases.py` are calibrated to one specific BlueStacks resolution. If you use a different resolution, you will need to re-measure them (see [Calibrating coordinates](#calibrating-coordinates)).
+> The tap coordinates in `phases.py` are calibrated to one specific BlueStacks resolution (1920x1080). If you use a different resolution, you will need to re-measure them (see [Calibrating coordinates](#calibrating-coordinates)).
 
 ## Requirements
 
