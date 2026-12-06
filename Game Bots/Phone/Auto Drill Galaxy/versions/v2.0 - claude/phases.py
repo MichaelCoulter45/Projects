@@ -2,8 +2,6 @@
 # 
 import logic
 import time
-import pyautogui
-
 
 
 def set_phase(self, new_phase:str) -> None:
@@ -33,7 +31,7 @@ def phase_prestige(self) -> None:
 #######################
 def activate_skills(skills:int=1) -> None:
     """ Activates skills up to however many you have. """
-    relative_x = 215 # 230 pixels from the start of the bluestacks window
+    relative_x = 215 # 215 pixels from the start of the bluestacks window
     relative_y = 1115 
     
     print(f"\n__Activating Skills__")
@@ -44,19 +42,6 @@ def activate_skills(skills:int=1) -> None:
 
 def buy_weapons(weapon_slots:int=1) -> None:
     """ buy weapons """
-    weapon_priority = [
-        "shockwave nova",
-        "rotating star",
-        "orbiting saw",
-        "gravity claw",
-        "black hole",
-        "chain arc",
-        "tree lightning",
-        "drill lance",
-        
-        "mortar",
-        "scatter burst",
-    ]
     logic.tap(500,1400) # Unlock weapon 2
     logic.tap(540,1100) # Choose weapon - second slot
     for _ in range(weapon_slots-1):
@@ -87,7 +72,7 @@ def upgrade_all_weapons(weapon_slots=1, skills:int=6, include_first_weapon:bool=
     relative_y = 1450
     
     drag_x1, drag_y1 = relative_x, relative_y
-    drag_x2, drag_y2 = relative_x, relative_y - 161
+    drag_x2, drag_y2 = relative_x, relative_y - 158
     
     # Upgrade weapons one by one.
     if include_first_weapon:
@@ -139,15 +124,12 @@ def observatory() -> None:
     logic.tap(800, 1800)
 
 
-def mining() -> None:
-    """ Attempts the mining minigame using template matching and custom pathfinding to click ores and dig deeper. """
-    
-
-
 def check_event() -> None:
     """ Collects event points """
     logic.tap(90, 580)
+    time.sleep(1)
     logic.tap(540, 1300)
+    time.sleep(1)
     logic.tap(540, 1130)
     logic.tap(855, 580)
-    logic.tap(80, 1925)
+    logic.tap(80, 1825)

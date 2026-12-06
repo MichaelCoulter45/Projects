@@ -1,6 +1,10 @@
 # bot.py
 # The bot's main loop. gui.py runs bot.run() in a background thread.
+import csv
+import datetime
 import json
+import subprocess
+import threading
 import time
 from pathlib import Path
 
@@ -9,6 +13,7 @@ import phases
 
 # Saved next to this file, so it works no matter which folder you launch from.
 SETTINGS_FILE = Path(__file__).with_name("settings.json")
+LOG_FILE = Path(__file__).with_name("prestige_log.csv")
 
 # (key, label, min, max). The GUI builds its spinboxes from this, and
 # load_settings() uses the limits to clamp anything weird in the file.
@@ -42,11 +47,15 @@ settings = {
     "skills": 6,
     "upgrade_cycles": 2,
     "collect_minutes": 30,
+    # [width, height] the tap coordinates were made for. None = learn it on the first run.
+    "resolution": None,
     "phases": {
         **{key: True for key, _ in PHASES},
         **{key: False for key, _, _ in TIMED_TASKS},
     },
 }
+
+_save_lock = threading.Lock()  # the GUI thread and the bot thread can both save
 
 
 def _read_settings_file() -> dict:
@@ -69,6 +78,11 @@ def load_settings() -> None:
         if isinstance(value, int) and not isinstance(value, bool):
             settings[key] = max(low, min(high, value))
 
+    res = data.get("resolution")
+    if (isinstance(res, list) and len(res) == 2
+            and all(isinstance(v, int) and not isinstance(v, bool) and v > 0 for v in res)):
+        settings["resolution"] = res
+
     saved_phases = data.get("phases")
     if isinstance(saved_phases, dict):
         for key in settings["phases"]:
@@ -79,17 +93,99 @@ def load_settings() -> None:
 
 def save_settings() -> None:
     """ Writes `settings` to settings.json. Other keys already in the file are kept. """
-    data = _read_settings_file()
-    data.update({k: v for k, v in settings.items() if k != "phases"})
-    old_phases = data.get("phases") if isinstance(data.get("phases"), dict) else {}
-    data["phases"] = {**old_phases, **settings["phases"]}
+    with _save_lock:
+        data = _read_settings_file()
+        data.update({k: v for k, v in settings.items() if k != "phases"})
+        old_phases = data.get("phases") if isinstance(data.get("phases"), dict) else {}
+        data["phases"] = {**old_phases, **settings["phases"]}
+        try:
+            # Write to a temp file first so a crash mid-write can't corrupt settings.json.
+            tmp = SETTINGS_FILE.with_suffix(".tmp")
+            tmp.write_text(json.dumps(data, indent=2), encoding="utf-8")
+            tmp.replace(SETTINGS_FILE)
+        except OSError as e:
+            print(f"Couldn't save {SETTINGS_FILE.name}: {e}")
+
+
+def preflight() -> bool:
+    """ Checks adb, the emulator, and the screen size BEFORE the bot taps anything.
+    Without this, a dropped connection or a changed BlueStacks resolution makes the bot
+    "tap" into nothing for hours while the log still looks healthy. Returns True if OK to run. """
     try:
-        # Write to a temp file first so a crash mid-write can't corrupt settings.json.
-        tmp = SETTINGS_FILE.with_suffix(".tmp")
-        tmp.write_text(json.dumps(data, indent=2), encoding="utf-8")
-        tmp.replace(SETTINGS_FILE)
+        devices = logic.get_devices()
+        ready = [serial for serial, state in devices if state == "device"]
+
+        if not ready and not devices:
+            print(f"No emulator found. Trying adb connect {logic.ADB_ADDRESS} ...")
+            logic.connect_adb()
+            devices = logic.get_devices()
+            ready = [serial for serial, state in devices if state == "device"]
+
+        if not ready:
+            if devices:
+                states = ", ".join(f"{serial} ({state})" for serial, state in devices)
+                print(f"The emulator isn't ready: {states}. Restart BlueStacks or run: adb kill-server")
+            else:
+                print("No emulator found. Start BlueStacks and enable ADB (Settings > Advanced), then press Start.")
+            return False
+        if len(ready) > 1:
+            print(f"{len(ready)} devices are connected ({', '.join(ready)}). adb can't tell which one to tap. "
+                  "Disconnect the extras (adb disconnect <serial>).")
+            return False
+
+        size = logic.get_screen_size()
+    except FileNotFoundError:
+        print("adb was not found. Install Android platform-tools and add it to your PATH.")
+        return False
+    except subprocess.TimeoutExpired:
+        print("adb didn't respond. Try: adb kill-server, then press Start again.")
+        return False
+
+    if size is None:
+        print("Couldn't read the screen size, so the resolution check was skipped.")
+        return True
+
+    saved = settings["resolution"]
+    if saved is None:
+        settings["resolution"] = list(size)
+        save_settings()
+        print(f"Connected: {ready[0]}. Screen size {size[0]}x{size[1]} saved as the size your tap coordinates are made for.")
+    elif tuple(saved) != size:
+        print(f"Screen size is {size[0]}x{size[1]}, but your tap coordinates were made for {saved[0]}x{saved[1]}. "
+              f"Set BlueStacks back to {saved[0]}x{saved[1]}, or delete \"resolution\" from {SETTINGS_FILE.name} "
+              "to re-learn it (and re-check your coordinates).")
+        return False
+    else:
+        print(f"Connected: {ready[0]} ({size[0]}x{size[1]}).")
+    return True
+
+
+LOG_COLUMNS = ["timestamp", "session", "run", "cycle_seconds",
+               "weapon_slots", "skills", "upgrade_cycles", "phases_off"]
+
+
+def log_prestige(session: str, run_count: int, cycle_seconds: float) -> None:
+    """ Appends one row to prestige_log.csv after each completed prestige. """
+    row = {
+        "timestamp": datetime.datetime.now().isoformat(timespec="seconds"),
+        "session": session,  # when Start was pressed, so you can group runs by session
+        "run": run_count,
+        "cycle_seconds": round(cycle_seconds, 1),  # excludes timed tasks and time spent paused
+        "weapon_slots": settings["weapon_slots"],
+        "skills": settings["skills"],
+        "upgrade_cycles": settings["upgrade_cycles"],
+        "phases_off": ";".join(key for key, _ in PHASES if not settings["phases"][key]),
+    }
+    try:
+        is_new = not LOG_FILE.exists() or LOG_FILE.stat().st_size == 0
+        with LOG_FILE.open("a", newline="", encoding="utf-8") as f:
+            writer = csv.DictWriter(f, fieldnames=LOG_COLUMNS)
+            if is_new:
+                writer.writeheader()
+            writer.writerow(row)
     except OSError as e:
-        print(f"Couldn't save {SETTINGS_FILE.name}: {e}")
+        # Windows locks a CSV that's open in Excel. Don't let that stop the bot.
+        print(f"Couldn't write {LOG_FILE.name} ({e}). Is it open in Excel?")
 
 
 def run_timed_tasks(last_run: dict[str, float]) -> None:
@@ -144,10 +240,14 @@ def run_cycle(run_count: int) -> bool:
 def run(on_prestige=lambda: None) -> None:
     """ Repeats prestige cycles until Stop is pressed.
     on_prestige is called after each completed prestige (the GUI uses it for its counter). """
-    run_count = 0
-    last_run: dict[str, float] = {}  # timed tasks start fresh each time you press Start
-    print("Running...")
     try:
+        if not preflight():
+            return
+
+        session = datetime.datetime.now().isoformat(timespec="seconds")
+        run_count = 0
+        last_run: dict[str, float] = {}  # timed tasks start fresh each time you press Start
+        print("Running...")
         while True:
             logic.checkpoint()  # honors Stop / Pause between cycles
             if not any(settings["phases"][key] for key, _ in PHASES):
@@ -157,7 +257,11 @@ def run(on_prestige=lambda: None) -> None:
             run_timed_tasks(last_run)  # between cycles = the game is on its main screen
 
             run_count += 1
+            cycle_start = time.monotonic()
+            paused_before = logic.paused_total
             if run_cycle(run_count):
+                cycle_seconds = (time.monotonic() - cycle_start) - (logic.paused_total - paused_before)
+                log_prestige(session, run_count, cycle_seconds)
                 on_prestige()
 
             print(f"\n\t...Restarting Cycle...")
